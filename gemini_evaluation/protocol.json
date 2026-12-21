@@ -1,0 +1,84 @@
+{
+  "status": "completed",
+  "prepared_at_utc": "2026-12-18T20:52:43.553947+00:00",
+  "provider": "Google Gemini API",
+  "requested_model": "gemini-3.5-flash-lite",
+  "passes": 3,
+  "canonical_request_id": "38e5c6d7f1e6a8fdd36d3a10a96c3b981917d58d21142c9b9e02489880a72de5",
+  "rubric_sha256": "d07a7e21423edcdee117ab41878ed0afa21010ea13a06e0149ef6e93af5bc262",
+  "generation_config_without_seed": {
+    "candidateCount": 1,
+    "maxOutputTokens": 32768,
+    "temperature": 0.0,
+    "responseMimeType": "application/json",
+    "responseJsonSchema": {
+      "type": "object",
+      "required": [
+        "request_id",
+        "ratings"
+      ],
+      "properties": {
+        "request_id": {
+          "type": "string"
+        },
+        "ratings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "item_id",
+              "originality",
+              "domain_competence",
+              "value",
+              "notes"
+            ],
+            "properties": {
+              "item_id": {
+                "type": "string"
+              },
+              "originality": {
+                "type": "integer"
+              },
+              "domain_competence": {
+                "type": "integer"
+              },
+              "value": {
+                "type": "integer"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "design": "Three fresh single-turn requests to one model. Only the item order and the decoding seed change between passes. All three passes are kept.",
+  "scenarios": 18,
+  "letter_records_per_pass": 108,
+  "unique_items_per_pass": 94,
+  "runs": [
+    {
+      "directory": "pass_01",
+      "order_seed": 2026,
+      "decoding_seed": 2026,
+      "request_id": "50f48bd3ddf0d4cc643369047335590cad6ccabadde0a5aea6f411062a0a8656",
+      "api_request_sha256": "ae82b83a20338b24a8f07fefdec0b8034bf38cf412b539cc69fcf75d7f125252"
+    },
+    {
+      "directory": "pass_02",
+      "order_seed": 2027,
+      "decoding_seed": 2027,
+      "request_id": "b3b3dcacd46e4966815abc62b2010874dab313c5f9c0591aeb4c9e2f6c4aa846",
+      "api_request_sha256": "4e6b2e1d5dc7c54d56f7e2a9019dd79e505e09f58dee01ebebeaac71680fefe2"
+    },
+    {
+      "directory": "pass_03",
+      "order_seed": 2028,
+      "decoding_seed": 2028,
+      "request_id": "512995792f63be4844f41425eb64d7337518073ca3b2b1f585fbc1c0f1c7053d",
+      "api_request_sha256": "6cff46a7f9f300b78fb0e38d20fb3410254a1c59f3e780d0498b295a898e5ab4"
+    }
+  ]
+}

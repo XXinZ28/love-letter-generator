@@ -1,0 +1,19 @@
+scenario_id,context,recipient,sender,memory,tone,memory_theme,seed
+S01,The sender is writing to their partner after a long late shift.,Mira,Chris,you saved me the last slice of cake after my late shift,understated,care,42
+S02,The sender is writing about a day when they had very little energy left.,Noor,Dani,you walked home with me when I was too tired to talk,understated,care,43
+S03,The sender thinks back to the morning of an important appointment.,Riley,Jordan,you held my hand until they called my name,expressive,care,44
+S04,The sender is writing after a stressful week away.,Sam,Alex,you stayed awake so I could call you when I got back,expressive,care,45
+S05,The sender remembers a rainy walk with their partner.,Lee,Jo,you lent me your jacket when the rain soaked mine,playful,care,46
+S06,The sender remembers a kitchen mishap at home.,Ari,Taylor,you brought me noodles after I burned the toast,playful,care,47
+S07,The sender remembers an unplanned day out with their partner.,Kim,Robin,we took the wrong bus and found a quiet beach,understated,adventure,48
+S08,The sender thinks back to a weekend walk in the hills.,Ellis,Max,we kept walking past the last marked trail,understated,adventure,49
+S09,The sender remembers their first trip abroad together.,Jamie,Casey,we jumped on the first ferry without checking where it went,expressive,adventure,50
+S10,The sender looks back on a long winter road trip.,Morgan,Quinn,we drove all night to see the northern lights,expressive,adventure,51
+S11,The sender remembers a meal at a new restaurant.,Drew,Sky,we ordered the one dish neither of us could pronounce,playful,adventure,52
+S12,The sender remembers an autumn outing.,Rowan,Blake,we got lost in the corn maze for two hours,playful,adventure,53
+S13,The sender thinks about an ordinary evening at home.,Avery,Charlie,we cooked dinner together without needing to talk,understated,closeness,54
+S14,The sender remembers a journey home together.,Hayden,Reese,we shared one pair of earphones on the train home,understated,closeness,55
+S15,The sender remembers a time when they lived in different cities.,Emery,Finley,we stayed on the phone until we both fell asleep,expressive,closeness,56
+S16,The sender remembers a camping night with their partner.,Parker,Sage,you told me about your childhood under the stars,expressive,closeness,57
+S17,The sender remembers a rainy Sunday at home.,Remy,Kai,we built a blanket fort and refused to leave it,playful,closeness,58
+S18,The sender remembers waiting for a late bus together.,Jules,Nico,we invented a secret handshake at the bus stop,playful,closeness,59

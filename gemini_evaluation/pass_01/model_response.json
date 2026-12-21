@@ -1,0 +1,663 @@
+{
+  "request_id": "50f48bd3ddf0d4cc643369047335590cad6ccabadde0a5aea6f411062a0a8656",
+  "ratings": [
+    {
+      "item_id": "J056",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Uses stock phrases closely tied to examples with a specific personal detail about the late shift."
+    },
+    {
+      "item_id": "J068",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Combines familiar emotional phrasing with a distinct travel memory."
+    },
+    {
+      "item_id": "J086",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Relies heavily on template structures while mentioning the train ride."
+    },
+    {
+      "item_id": "J021",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Captures a touching moment cleanly and effectively within the expressive tone."
+    },
+    {
+      "item_id": "J060",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Fits the understated style well using a nice detour memory."
+    },
+    {
+      "item_id": "J078",
+      "originality": 2,
+      "domain_competence": 2,
+      "value": 2,
+      "notes": "Mixes playful opening with mismatched map-holding lines from a different context."
+    },
+    {
+      "item_id": "J038",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Maintains an expressive tone with a coherent ferry memory."
+    },
+    {
+      "item_id": "J018",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Good fit for the long-distance phone call memory using standard expressive wording."
+    },
+    {
+      "item_id": "J062",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Straightforward understated letter that clearly references the tired walk home."
+    },
+    {
+      "item_id": "J075",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive tone suits the hand-holding memory well despite familiar phrases."
+    },
+    {
+      "item_id": "J003",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Combines cake memory with standard discovery phrasing."
+    },
+    {
+      "item_id": "J044",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "A simple understated note fitting the bus and beach memory."
+    },
+    {
+      "item_id": "J007",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Standard understated phrasing applied to the earphones memory."
+    },
+    {
+      "item_id": "J049",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful legal opening paired appropriately with a corn maze memory."
+    },
+    {
+      "item_id": "J012",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Generic understated letter adapted for the walking trail memory."
+    },
+    {
+      "item_id": "J004",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Captures the romantic and personal nature of the childhood stargazing memory."
+    },
+    {
+      "item_id": "J023",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive phrasing fits the supportive late-night call well."
+    },
+    {
+      "item_id": "J043",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Solid execution of the expressive ferry trip letter."
+    },
+    {
+      "item_id": "J085",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful corn maze letter with a good thematic ending."
+    },
+    {
+      "item_id": "J034",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Effective emotional resonance for the phone call memory."
+    },
+    {
+      "item_id": "J092",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Humorous report style fits the unpronounceable restaurant dish nicely."
+    },
+    {
+      "item_id": "J087",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Quiet dinner memory fits the understated tone smoothly."
+    },
+    {
+      "item_id": "J059",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive lines pair well with falling asleep on the phone."
+    },
+    {
+      "item_id": "J088",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Blames partner for the jacket loan in a fun, lighthearted way."
+    },
+    {
+      "item_id": "J094",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Expressive evening phrasing elevates the hand-holding appointment memory."
+    },
+    {
+      "item_id": "J067",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Good playful tone matching the noodle delivery after burnt toast."
+    },
+    {
+      "item_id": "J089",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Strong emotional connection to the appointment memory."
+    },
+    {
+      "item_id": "J009",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Consistent expressive tone for the long-distance phone memory."
+    },
+    {
+      "item_id": "J017",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Understated dinner memory paired with standard detour wording."
+    },
+    {
+      "item_id": "J040",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Heart-racing phrasing works well for the tense appointment memory."
+    },
+    {
+      "item_id": "J073",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Nice combination of the hand-holding memory with expressive longing."
+    },
+    {
+      "item_id": "J053",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful framing for the funny restaurant dish memory."
+    },
+    {
+      "item_id": "J039",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Reliving the childhood stories under the stars feels deeply personal."
+    },
+    {
+      "item_id": "J008",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive gratitude for staying awake after a stressful week."
+    },
+    {
+      "item_id": "J032",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Formal report joke fits the tricky menu order well."
+    },
+    {
+      "item_id": "J084",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Simple, fitting understated text for a quiet evening at home."
+    },
+    {
+      "item_id": "J026",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive tone captures the relief of calling after time away."
+    },
+    {
+      "item_id": "J055",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Childhood stargazing memory pairs nicely with wide-world phrasing."
+    },
+    {
+      "item_id": "J028",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Understated train earphones memory expressed simply."
+    },
+    {
+      "item_id": "J050",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Standard late-shift cake memory using basic understated phrasing."
+    },
+    {
+      "item_id": "J061",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful corn maze letter with a humorous life-jacket punchline."
+    },
+    {
+      "item_id": "J024",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Blanket fort memory fits the playful tone well."
+    },
+    {
+      "item_id": "J082",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Warm expressive tone highlights the childhood stargazing memory."
+    },
+    {
+      "item_id": "J020",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful blame for the noodles and toast incident."
+    },
+    {
+      "item_id": "J090",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Train earphones memory paired with standard understated lines."
+    },
+    {
+      "item_id": "J079",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Northern lights road trip memory shines in this expressive letter."
+    },
+    {
+      "item_id": "J064",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Simple understated note about walking home tired."
+    },
+    {
+      "item_id": "J042",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Captures the excitement of the northern lights road trip."
+    },
+    {
+      "item_id": "J010",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive phone-asleep memory with a romantic closing."
+    },
+    {
+      "item_id": "J030",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful secret handshake letter with good humorous energy."
+    },
+    {
+      "item_id": "J070",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Stargazing memory blends well with the expressive longing tone."
+    },
+    {
+      "item_id": "J019",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful restaurant mishap framed with witty blame."
+    },
+    {
+      "item_id": "J035",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Simple understated letter for the wrong bus and beach memory."
+    },
+    {
+      "item_id": "J036",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Secret handshake at the bus stop suits the playful tone nicely."
+    },
+    {
+      "item_id": "J006",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Strong emotional connection to the childhood stargazing memory."
+    },
+    {
+      "item_id": "J022",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful blanket fort memory with fun hobby framing."
+    },
+    {
+      "item_id": "J047",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Train earphones memory with standard understated phrasing."
+    },
+    {
+      "item_id": "J005",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Blanket fort memory pairs well with playful banter."
+    },
+    {
+      "item_id": "J069",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Jacket loan memory framed playfully with snack references."
+    },
+    {
+      "item_id": "J091",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful restaurant dish memory with funny life jacket sign-off."
+    },
+    {
+      "item_id": "J048",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Noodle delivery memory matched with legal playfulness."
+    },
+    {
+      "item_id": "J025",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive call-back memory after a stressful week."
+    },
+    {
+      "item_id": "J052",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Jacket loan memory paired with playful obligation jokes."
+    },
+    {
+      "item_id": "J046",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Quiet dinner memory with simple understated phrasing."
+    },
+    {
+      "item_id": "J045",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Dinner memory paired with mismatched discovery lines."
+    },
+    {
+      "item_id": "J033",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Tired walk home memory with generic discovery lines."
+    },
+    {
+      "item_id": "J051",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful legal opening for the soaked jacket memory."
+    },
+    {
+      "item_id": "J027",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Ferry trip memory expressed with genuine emotional resonance."
+    },
+    {
+      "item_id": "J093",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Quiet beach memory with basic understated phrasing."
+    },
+    {
+      "item_id": "J081",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful blame for the difficult menu item."
+    },
+    {
+      "item_id": "J002",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Northern lights road trip memory shines in this expressive note."
+    },
+    {
+      "item_id": "J058",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Emotional intensity fits the northern lights road trip memory."
+    },
+    {
+      "item_id": "J013",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Secret handshake memory framed as a formal report."
+    },
+    {
+      "item_id": "J037",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Formal report joke suits the blanket fort memory well."
+    },
+    {
+      "item_id": "J015",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful legal framing for the blanket fort memory."
+    },
+    {
+      "item_id": "J011",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Corn maze memory paired with lighthearted humor."
+    },
+    {
+      "item_id": "J001",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Walking trail memory expressed with standard understated wording."
+    },
+    {
+      "item_id": "J031",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Tired walk home memory with simple understated appreciation."
+    },
+    {
+      "item_id": "J057",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Wrong bus and beach memory with basic understated lines."
+    },
+    {
+      "item_id": "J076",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Tired walk home memory with standard understated phrasing."
+    },
+    {
+      "item_id": "J063",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Walking trail memory expressed simply in the understated style."
+    },
+    {
+      "item_id": "J071",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Late-shift cake memory with standard understated appreciation."
+    },
+    {
+      "item_id": "J074",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Beach detour memory combined with standard lookout lines."
+    },
+    {
+      "item_id": "J054",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Expressive gratitude for the late-night call after a tough week."
+    },
+    {
+      "item_id": "J072",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Northern lights road trip memory shines with expressive longing."
+    },
+    {
+      "item_id": "J080",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Quiet dinner memory with simple understated phrasing."
+    },
+    {
+      "item_id": "J077",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Train earphones memory paired with mismatched detour lines."
+    },
+    {
+      "item_id": "J029",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Late-shift cake memory expressed simply and directly."
+    },
+    {
+      "item_id": "J014",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Playful bus stop handshake memory with a snack sign-off."
+    },
+    {
+      "item_id": "J083",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Formal report joke fits the corn maze memory well."
+    },
+    {
+      "item_id": "J066",
+      "originality": 1,
+      "domain_competence": 3,
+      "value": 2,
+      "notes": "Walking past the trail memory with standard understated lines."
+    },
+    {
+      "item_id": "J065",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 4,
+      "notes": "Ferry trip memory carries strong romantic weight in expressive tone."
+    },
+    {
+      "item_id": "J041",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Noodle delivery memory paired with playful spoiling jokes."
+    },
+    {
+      "item_id": "J016",
+      "originality": 2,
+      "domain_competence": 3,
+      "value": 3,
+      "notes": "Formal report framing for the soaked jacket memory."
+    }
+  ]
+}

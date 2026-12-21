@@ -1,0 +1,475 @@
+{
+  "request_id": "512995792f63be4844f41425eb64d7337518073ca3b2b1f585fbc1c0f1c7053d",
+  "ratings": [
+    {
+      "item_id": "J003",
+      "score": 3,
+      "notes": "Mentions a specific late-shift memory, but the sentiment about discovering places feels less connected to the specific situation."
+    },
+    {
+      "item_id": "J063",
+      "score": 3,
+      "notes": "Ties a trail walk memory to discovering new places, offering a moderately relevant personal connection."
+    },
+    {
+      "item_id": "J076",
+      "score": 3,
+      "notes": "Connects walking home tired with being able to be oneself, providing some situational relevance."
+    },
+    {
+      "item_id": "J077",
+      "score": 3,
+      "notes": "Brings in sharing earphones on the train, but the follow-up line about detours applies broadly to travel."
+    },
+    {
+      "item_id": "J081",
+      "score": 3,
+      "notes": "Uses an unpronounceable restaurant dish as a playful hook, though the ending is more generic banter."
+    },
+    {
+      "item_id": "J074",
+      "score": 3,
+      "notes": "Links a wrong bus ride to noticing quiet care, making the memory feel personal."
+    },
+    {
+      "item_id": "J082",
+      "score": 5,
+      "notes": "The childhood memory under the stars directly justifies why the space next to the partner feels like home."
+    },
+    {
+      "item_id": "J075",
+      "score": 5,
+      "notes": "Holding hands during an important appointment directly anchors the desire for the partner's presence."
+    },
+    {
+      "item_id": "J057",
+      "score": 3,
+      "notes": "Mentions the wrong bus memory, though the phrasing about detours is somewhat standard."
+    },
+    {
+      "item_id": "J064",
+      "score": 3,
+      "notes": "References walking home tired, supported by noticing quiet acts of care."
+    },
+    {
+      "item_id": "J010",
+      "score": 5,
+      "notes": "Falling asleep on phone calls in different cities emotionally ties directly into wanting to spend the night together."
+    },
+    {
+      "item_id": "J045",
+      "score": 1,
+      "notes": "Cooking dinner in silence is paired with discovering new places, which feels disconnected."
+    },
+    {
+      "item_id": "J014",
+      "score": 3,
+      "notes": "Uses a bus stop handshake playfully, but the closing snack remark is somewhat generic."
+    },
+    {
+      "item_id": "J028",
+      "score": 3,
+      "notes": "Train earphones memory is nicely tied to noticing quiet ways of looking out for the sender."
+    },
+    {
+      "item_id": "J020",
+      "score": 3,
+      "notes": "Blames the partner for noodles after burned toast, blending humor with a personal touch."
+    },
+    {
+      "item_id": "J058",
+      "score": 5,
+      "notes": "Driving all night for the northern lights makes the emotional payoff about home deeply meaningful."
+    },
+    {
+      "item_id": "J070",
+      "score": 5,
+      "notes": "Childhood stories under the stars powerfully connect to making the world feel bigger."
+    },
+    {
+      "item_id": "J005",
+      "score": 3,
+      "notes": "Blanket fort memory fits the playful tone well, though the debate line is a standard template."
+    },
+    {
+      "item_id": "J052",
+      "score": 3,
+      "notes": "Lending a jacket is a sweet specific memory framed with playful banter."
+    },
+    {
+      "item_id": "J035",
+      "score": 3,
+      "notes": "Wrong bus memory grounds the message, though the detour reflection is standard."
+    },
+    {
+      "item_id": "J051",
+      "score": 3,
+      "notes": "Jacket-lending memory is framed through a fun formal-report conceit."
+    },
+    {
+      "item_id": "J029",
+      "score": 3,
+      "notes": "Late-shift cake memory paired with feeling looked after makes for a warm, grounded note."
+    },
+    {
+      "item_id": "J009",
+      "score": 5,
+      "notes": "Long-distance phone calls create a strong emotional bridge to wanting to hold each other again."
+    },
+    {
+      "item_id": "J056",
+      "score": 3,
+      "notes": "Late-shift cake memory supports the theme of looking out for one another."
+    },
+    {
+      "item_id": "J033",
+      "score": 3,
+      "notes": "Tired walk home is mentioned, though paired with discovering new places which is slightly mismatched."
+    },
+    {
+      "item_id": "J055",
+      "score": 5,
+      "notes": "Childhood memories under the stars make the desire to sit together emotionally resonant."
+    },
+    {
+      "item_id": "J087",
+      "score": 3,
+      "notes": "Silent cooking together matches well with noticing quiet acts of care."
+    },
+    {
+      "item_id": "J089",
+      "score": 5,
+      "notes": "Holding hands at an appointment grounds the small kindnesses in a powerful emotional response."
+    },
+    {
+      "item_id": "J059",
+      "score": 5,
+      "notes": "Falling asleep on the phone across cities makes the longing feel earned and specific."
+    },
+    {
+      "item_id": "J042",
+      "score": 5,
+      "notes": "Driving all night for northern lights naturally connects to unknown streets feeling like a story."
+    },
+    {
+      "item_id": "J090",
+      "score": 3,
+      "notes": "Train earphones memory provides a sweet, relatable detail for a commute."
+    },
+    {
+      "item_id": "J092",
+      "score": 3,
+      "notes": "Pronunciation mishap at a restaurant offers a fun memory with affectionate teasing."
+    },
+    {
+      "item_id": "J007",
+      "score": 3,
+      "notes": "Earphones on the train creates a calm, personal atmosphere."
+    },
+    {
+      "item_id": "J083",
+      "score": 3,
+      "notes": "Getting lost in a corn maze provides a playful premise for a lighthearted note."
+    },
+    {
+      "item_id": "J043",
+      "score": 5,
+      "notes": "Spontaneous ferry trip directly justifies why the partner makes the world feel bigger."
+    },
+    {
+      "item_id": "J066",
+      "score": 3,
+      "notes": "Walking past the trail marker nicely fits a shared love of exploring."
+    },
+    {
+      "item_id": "J069",
+      "score": 3,
+      "notes": "Jacket-lending memory is blended well with playful blanket sharing."
+    },
+    {
+      "item_id": "J032",
+      "score": 3,
+      "notes": "Unpronounceable dish memory pairs nicely with playful banter about bad ideas."
+    },
+    {
+      "item_id": "J053",
+      "score": 3,
+      "notes": "Menu mishap is used as a lighthearted excuse to tease the partner."
+    },
+    {
+      "item_id": "J065",
+      "score": 5,
+      "notes": "Spontaneous ferry ride deeply connects to everyday care and having many stories to share."
+    },
+    {
+      "item_id": "J019",
+      "score": 3,
+      "notes": "Restaurant menu mishap gives a fun context to playful teasing."
+    },
+    {
+      "item_id": "J044",
+      "score": 3,
+      "notes": "Wrong bus memory supports feeling looked after in a quiet way."
+    },
+    {
+      "item_id": "J088",
+      "score": 3,
+      "notes": "Jacket-lending memory serves as a humorous setup for playful arguments."
+    },
+    {
+      "item_id": "J062",
+      "score": 3,
+      "notes": "Walking home tired pairs well with noticing quiet acts of care."
+    },
+    {
+      "item_id": "J072",
+      "score": 5,
+      "notes": "Northern lights road trip makes the world-expanding sentiment feel completely earned."
+    },
+    {
+      "item_id": "J018",
+      "score": 5,
+      "notes": "Phone calls until sleep connect strongly to the sense of starting a new story together."
+    },
+    {
+      "item_id": "J016",
+      "score": 3,
+      "notes": "Jacket-lending memory is wrapped in a humorous formal report style."
+    },
+    {
+      "item_id": "J024",
+      "score": 3,
+      "notes": "Blanket fort memory fits the playful and humorous tone of the message."
+    },
+    {
+      "item_id": "J012",
+      "score": 3,
+      "notes": "Walking past the trail marker supports noticing quiet ways of looking out for each other."
+    },
+    {
+      "item_id": "J036",
+      "score": 3,
+      "notes": "Secret handshake memory anchors a playful and lighthearted note."
+    },
+    {
+      "item_id": "J013",
+      "score": 3,
+      "notes": "Bus stop handshake frames a fun and slightly cheeky message."
+    },
+    {
+      "item_id": "J037",
+      "score": 3,
+      "notes": "Blanket fort memory works well with the playful framing of suspicious care."
+    },
+    {
+      "item_id": "J093",
+      "score": 3,
+      "notes": "Wrong bus memory pairs nicely with feeling looked after by the partner."
+    },
+    {
+      "item_id": "J015",
+      "score": 3,
+      "notes": "Blanket fort memory provides a cheerful and playful context."
+    },
+    {
+      "item_id": "J041",
+      "score": 3,
+      "notes": "Noodles after burned toast creates a humorous, caring dynamic."
+    },
+    {
+      "item_id": "J050",
+      "score": 3,
+      "notes": "Late-shift cake memory supports a gentle and appreciative tone."
+    },
+    {
+      "item_id": "J022",
+      "score": 3,
+      "notes": "Blanket fort memory is used as a playful intro for friendly banter."
+    },
+    {
+      "item_id": "J084",
+      "score": 3,
+      "notes": "Cooking dinner in silence creates a peaceful, comfortable mood."
+    },
+    {
+      "item_id": "J027",
+      "score": 5,
+      "notes": "Spontaneous ferry trip powerfully reinforces the feeling of the world opening up."
+    },
+    {
+      "item_id": "J011",
+      "score": 3,
+      "notes": "Corn maze memory sets up a playful and teasing tone."
+    },
+    {
+      "item_id": "J049",
+      "score": 3,
+      "notes": "Getting lost in a corn maze is paired with a funny upside-down map joke."
+    },
+    {
+      "item_id": "J031",
+      "score": 3,
+      "notes": "Tired walk home is a sweet, supportive memory."
+    },
+    {
+      "item_id": "J006",
+      "score": 5,
+      "notes": "Childhood memories under the stars make the feeling of home exceptionally touching."
+    },
+    {
+      "item_id": "J060",
+      "score": 3,
+      "notes": "Wrong bus memory gives a nice specific touch to an understated message."
+    },
+    {
+      "item_id": "J054",
+      "score": 5,
+      "notes": "Staying awake for a return call directly elevates the meaning of small kindnesses."
+    },
+    {
+      "item_id": "J030",
+      "score": 3,
+      "notes": "Secret handshake memory adds a cute and playful dynamic."
+    },
+    {
+      "item_id": "J038",
+      "score": 5,
+      "notes": "Spontaneous ferry trip makes wanting to see the world together feel completely natural."
+    },
+    {
+      "item_id": "J017",
+      "score": 3,
+      "notes": "Silent cooking memory fits an understated and comfortable tone."
+    },
+    {
+      "item_id": "J061",
+      "score": 3,
+      "notes": "Corn maze memory works nicely with playful blanket-sharing banter."
+    },
+    {
+      "item_id": "J039",
+      "score": 5,
+      "notes": "Childhood stories under the stars tie beautifully into appreciating small kindnesses."
+    },
+    {
+      "item_id": "J078",
+      "score": 3,
+      "notes": "Noodles after burned toast pairs with a funny upside-down map joke."
+    },
+    {
+      "item_id": "J086",
+      "score": 3,
+      "notes": "Sharing earphones on the train is a sweet, quiet detail."
+    },
+    {
+      "item_id": "J026",
+      "score": 5,
+      "notes": "Staying awake for a return call bridges into the feeling of unknown streets and new stories."
+    },
+    {
+      "item_id": "J008",
+      "score": 5,
+      "notes": "Staying awake for a call directly exemplifies the caring nature mentioned in the text."
+    },
+    {
+      "item_id": "J071",
+      "score": 3,
+      "notes": "Late-shift cake memory cleanly supports feeling looked after."
+    },
+    {
+      "item_id": "J067",
+      "score": 3,
+      "notes": "Noodles after burned toast provides a lighthearted, comforting context."
+    },
+    {
+      "item_id": "J073",
+      "score": 5,
+      "notes": "Holding hands at an appointment makes the desire to spend the night together very meaningful."
+    },
+    {
+      "item_id": "J001",
+      "score": 3,
+      "notes": "Trail walking memory supports an understated and pleasant message."
+    },
+    {
+      "item_id": "J068",
+      "score": 5,
+      "notes": "Spontaneous ferry trip makes the world going quiet feel like a natural consequence."
+    },
+    {
+      "item_id": "J094",
+      "score": 5,
+      "notes": "Holding hands at an appointment gives weight to the small kindnesses received."
+    },
+    {
+      "item_id": "J079",
+      "score": 5,
+      "notes": "Northern lights road trip strongly justifies the feeling of home next to the partner."
+    },
+    {
+      "item_id": "J080",
+      "score": 3,
+      "notes": "Silent cooking together provides a comfortable, authentic memory."
+    },
+    {
+      "item_id": "J040",
+      "score": 5,
+      "notes": "Holding hands at an appointment fits seamlessly with the metaphor of unknown streets."
+    },
+    {
+      "item_id": "J025",
+      "score": 5,
+      "notes": "Staying awake for a call gives strong emotional backing to the desire to explore."
+    },
+    {
+      "item_id": "J002",
+      "score": 5,
+      "notes": "Northern lights road trip connects deeply with the idea of a story-like journey."
+    },
+    {
+      "item_id": "J085",
+      "score": 3,
+      "notes": "Corn maze memory works well with the playful map-holding joke."
+    },
+    {
+      "item_id": "J021",
+      "score": 5,
+      "notes": "Holding hands at an appointment anchors the small kindnesses in a deeply resonant way."
+    },
+    {
+      "item_id": "J034",
+      "score": 5,
+      "notes": "Phone calls until sleep across cities emotionally supports wanting to see the world together."
+    },
+    {
+      "item_id": "J047",
+      "score": 3,
+      "notes": "Train earphones memory is sweet, though the second sentence is a bit generic."
+    },
+    {
+      "item_id": "J048",
+      "score": 3,
+      "notes": "Noodles after burned toast fits well with playful teasing about being spoiled."
+    },
+    {
+      "item_id": "J004",
+      "score": 5,
+      "notes": "Childhood memories under the stars make the space next to the partner feel like home."
+    },
+    {
+      "item_id": "J091",
+      "score": 3,
+      "notes": "Restaurant mispronunciation gives a fun, lighthearted angle to the note."
+    },
+    {
+      "item_id": "J023",
+      "score": 5,
+      "notes": "Staying awake for a call provides a powerful foundation for appreciating small kindnesses."
+    },
+    {
+      "item_id": "J046",
+      "score": 3,
+      "notes": "Silent cooking together offers a cozy and personal detail."
+    }
+  ]
+}

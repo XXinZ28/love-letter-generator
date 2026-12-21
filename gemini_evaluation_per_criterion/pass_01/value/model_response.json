@@ -1,0 +1,475 @@
+{
+  "request_id": "50f48bd3ddf0d4cc643369047335590cad6ccabadde0a5aea6f411062a0a8656",
+  "ratings": [
+    {
+      "item_id": "J056",
+      "score": 3,
+      "notes": "Mentions the specific late shift memory, giving the letter personal context."
+    },
+    {
+      "item_id": "J068",
+      "score": 3,
+      "notes": "Ties the ferry memory to an expression of anticipation for future trips."
+    },
+    {
+      "item_id": "J086",
+      "score": 3,
+      "notes": "Uses the train earphones memory to ground the affection."
+    },
+    {
+      "item_id": "J021",
+      "score": 5,
+      "notes": "The memory of holding hands during an appointment adds deep emotional weight to the sentiment."
+    },
+    {
+      "item_id": "J060",
+      "score": 3,
+      "notes": "The wrong bus and beach memory gives the detour theme specific meaning."
+    },
+    {
+      "item_id": "J078",
+      "score": 3,
+      "notes": "Connects the burned toast memory with a playful tone."
+    },
+    {
+      "item_id": "J038",
+      "score": 3,
+      "notes": "References the ferry memory directly to support the desire for adventure."
+    },
+    {
+      "item_id": "J018",
+      "score": 3,
+      "notes": "The phone call memory anchors the long-distance longing."
+    },
+    {
+      "item_id": "J062",
+      "score": 3,
+      "notes": "The tired walk home makes the appreciation feel earned and specific."
+    },
+    {
+      "item_id": "J075",
+      "score": 3,
+      "notes": "Uses the hand-holding memory to support a wide-eyed expressive tone."
+    },
+    {
+      "item_id": "J003",
+      "score": 1,
+      "notes": "The cake memory is mentioned, but the follow-up about discovering new places feels disconnected from a late shift context."
+    },
+    {
+      "item_id": "J044",
+      "score": 3,
+      "notes": "References the wrong bus memory appropriately."
+    },
+    {
+      "item_id": "J007",
+      "score": 3,
+      "notes": "The earphones memory grounds the gentle closing sentiment."
+    },
+    {
+      "item_id": "J049",
+      "score": 3,
+      "notes": "The corn maze memory provides a nice anchor for the playful legal framing."
+    },
+    {
+      "item_id": "J012",
+      "score": 3,
+      "notes": "Uses the trail memory to support the feeling of being looked after."
+    },
+    {
+      "item_id": "J004",
+      "score": 5,
+      "notes": "The childhood stories under the stars memory carries a strong, intimate emotional resonance."
+    },
+    {
+      "item_id": "J023",
+      "score": 5,
+      "notes": "Staying awake after a stressful trip makes the gratitude intensely meaningful."
+    },
+    {
+      "item_id": "J043",
+      "score": 3,
+      "notes": "The ferry memory effectively anchors the expressive tone."
+    },
+    {
+      "item_id": "J085",
+      "score": 3,
+      "notes": "The corn maze memory suits the playful closing."
+    },
+    {
+      "item_id": "J034",
+      "score": 3,
+      "notes": "The sleeping on the phone memory fits the long-distance theme well."
+    },
+    {
+      "item_id": "J092",
+      "score": 3,
+      "notes": "Pronunciation mishap memory makes the playful banter feel personal."
+    },
+    {
+      "item_id": "J087",
+      "score": 3,
+      "notes": "Quiet cooking together memory grounds the understated affection."
+    },
+    {
+      "item_id": "J059",
+      "score": 3,
+      "notes": "Phone call memory supports the expressive nighttime longing."
+    },
+    {
+      "item_id": "J088",
+      "score": 3,
+      "notes": "Borrowed jacket memory fits the playful mock-blame."
+    },
+    {
+      "item_id": "J094",
+      "score": 5,
+      "notes": "Hand-holding during the appointment makes the expressive appreciation deeply moving."
+    },
+    {
+      "item_id": "J067",
+      "score": 3,
+      "notes": "Noodles after burned toast anchors the playful note."
+    },
+    {
+      "item_id": "J089",
+      "score": 5,
+      "notes": "The appointment memory provides strong emotional grounding for the letter."
+    },
+    {
+      "item_id": "J009",
+      "score": 3,
+      "notes": "Phone call memory fits the expressive reunion anticipation."
+    },
+    {
+      "item_id": "J017",
+      "score": 1,
+      "notes": "Cooking dinner memory is paired with a mismatched line about discovering new places."
+    },
+    {
+      "item_id": "J040",
+      "score": 3,
+      "notes": "Appointment memory supports the expressive travel metaphor."
+    },
+    {
+      "item_id": "J073",
+      "score": 5,
+      "notes": "Hand-holding during an appointment ties powerfully into the desire to be beside them."
+    },
+    {
+      "item_id": "J053",
+      "score": 3,
+      "notes": "Unpronounceable dish memory supports the playful obligation joke."
+    },
+    {
+      "item_id": "J039",
+      "score": 5,
+      "notes": "Childhood stories under the stars creates a deeply intimate shared moment."
+    },
+    {
+      "item_id": "J008",
+      "score": 5,
+      "notes": "Staying awake for a returning partner makes the expressive gratitude very meaningful."
+    },
+    {
+      "item_id": "J032",
+      "score": 3,
+      "notes": "Restaurant memory fits the playful reporting style."
+    },
+    {
+      "item_id": "J084",
+      "score": 3,
+      "notes": "Quiet evening cooking memory grounds the understated tone."
+    },
+    {
+      "item_id": "J026",
+      "score": 3,
+      "notes": "Staying awake memory anchors the expressive adventure theme."
+    },
+    {
+      "item_id": "J055",
+      "score": 5,
+      "notes": "Childhood stories under the stars gives the expressive letter deep personal value."
+    },
+    {
+      "item_id": "J028",
+      "score": 3,
+      "notes": "Train earphones memory fits the understated tone."
+    },
+    {
+      "item_id": "J050",
+      "score": 3,
+      "notes": "Late shift cake memory gives the note specific context."
+    },
+    {
+      "item_id": "J061",
+      "score": 3,
+      "notes": "Corn maze memory works well with the playful life jacket joke."
+    },
+    {
+      "item_id": "J024",
+      "score": 3,
+      "notes": "Blanket fort memory fits the playful tone."
+    },
+    {
+      "item_id": "J082",
+      "score": 5,
+      "notes": "Childhood stories under the stars creates a strong emotional anchor."
+    },
+    {
+      "item_id": "J020",
+      "score": 3,
+      "notes": "Noodles and burned toast memory supports the playful mock-blame."
+    },
+    {
+      "item_id": "J090",
+      "score": 3,
+      "notes": "Earphones memory grounds the understated message."
+    },
+    {
+      "item_id": "J079",
+      "score": 5,
+      "notes": "Driving all night for northern lights makes the home comparison deeply moving."
+    },
+    {
+      "item_id": "J064",
+      "score": 3,
+      "notes": "Tired walk home memory grounds the appreciation."
+    },
+    {
+      "item_id": "J042",
+      "score": 5,
+      "notes": "Northern lights road trip memory gives the expressive phrasing strong emotional backing."
+    },
+    {
+      "item_id": "J010",
+      "score": 3,
+      "notes": "Phone call memory anchors the expressive nighttime desire."
+    },
+    {
+      "item_id": "J030",
+      "score": 3,
+      "notes": "Bus stop secret handshake fits the playful tone."
+    },
+    {
+      "item_id": "J070",
+      "score": 5,
+      "notes": "Childhood stories under the stars provides a deeply meaningful shared memory."
+    },
+    {
+      "item_id": "J019",
+      "score": 3,
+      "notes": "Restaurant menu memory anchors the playful banter."
+    },
+    {
+      "item_id": "J035",
+      "score": 3,
+      "notes": "Wrong bus and beach memory fits the understated detour theme."
+    },
+    {
+      "item_id": "J036",
+      "score": 3,
+      "notes": "Secret handshake memory fits the playful style."
+    },
+    {
+      "item_id": "J006",
+      "score": 5,
+      "notes": "Childhood stories under the stars makes the expressive home sentiment very resonant."
+    },
+    {
+      "item_id": "J022",
+      "score": 3,
+      "notes": "Blanket fort memory fits the playful tone well."
+    },
+    {
+      "item_id": "J047",
+      "score": 3,
+      "notes": "Train earphones memory anchors the understated message."
+    },
+    {
+      "item_id": "J005",
+      "score": 3,
+      "notes": "Blanket fort memory suits the playful debate joke."
+    },
+    {
+      "item_id": "J069",
+      "score": 3,
+      "notes": "Borrowed jacket memory fits the playful snack joke."
+    },
+    {
+      "item_id": "J091",
+      "score": 3,
+      "notes": "Restaurant dish memory supports the playful life jacket joke."
+    },
+    {
+      "item_id": "J048",
+      "score": 3,
+      "notes": "Burned toast and noodles memory anchors the playful framing."
+    },
+    {
+      "item_id": "J025",
+      "score": 5,
+      "notes": "Staying awake after a stressful week makes the expressive sentiment feel very earned."
+    },
+    {
+      "item_id": "J052",
+      "score": 3,
+      "notes": "Jacket memory fits the playful favor-returning joke."
+    },
+    {
+      "item_id": "J046",
+      "score": 3,
+      "notes": "Quiet cooking memory grounds the understated note."
+    },
+    {
+      "item_id": "J045",
+      "score": 1,
+      "notes": "Cooking dinner memory is mismatched with a line about discovering new places."
+    },
+    {
+      "item_id": "J033",
+      "score": 1,
+      "notes": "Tired walk home memory is paired with a generic line about discovering new places."
+    },
+    {
+      "item_id": "J051",
+      "score": 3,
+      "notes": "Jacket memory fits the playful official report tone."
+    },
+    {
+      "item_id": "J027",
+      "score": 3,
+      "notes": "Ferry memory supports the expressive adventure theme."
+    },
+    {
+      "item_id": "J093",
+      "score": 3,
+      "notes": "Wrong bus memory anchors the understated affection."
+    },
+    {
+      "item_id": "J081",
+      "score": 3,
+      "notes": "Restaurant dish memory fits the playful missing-you joke."
+    },
+    {
+      "item_id": "J002",
+      "score": 5,
+      "notes": "Northern lights road trip memory gives the expressive lines profound emotional weight."
+    },
+    {
+      "item_id": "J058",
+      "score": 5,
+      "notes": "Driving all night for northern lights makes the home comparison deeply resonant."
+    },
+    {
+      "item_id": "J013",
+      "score": 3,
+      "notes": "Secret handshake memory fits the playful life jacket joke."
+    },
+    {
+      "item_id": "J037",
+      "score": 3,
+      "notes": "Blanket fort memory fits the playful official report tone."
+    },
+    {
+      "item_id": "J015",
+      "score": 3,
+      "notes": "Blanket fort memory supports the playful legal tone."
+    },
+    {
+      "item_id": "J011",
+      "score": 3,
+      "notes": "Corn maze memory fits the playful tone."
+    },
+    {
+      "item_id": "J001",
+      "score": 3,
+      "notes": "Trail memory grounds the understated walking sentiment."
+    },
+    {
+      "item_id": "J031",
+      "score": 3,
+      "notes": "Tired walk home memory anchors the understated care."
+    },
+    {
+      "item_id": "J057",
+      "score": 3,
+      "notes": "Wrong bus and beach memory fits the understated detour theme."
+    },
+    {
+      "item_id": "J076",
+      "score": 3,
+      "notes": "Tired walk home memory supports the comfortable being-myself sentiment."
+    },
+    {
+      "item_id": "J063",
+      "score": 3,
+      "notes": "Trail memory grounds the understated discovery theme."
+    },
+    {
+      "item_id": "J071",
+      "score": 3,
+      "notes": "Late shift cake memory anchors the feeling of being looked after."
+    },
+    {
+      "item_id": "J074",
+      "score": 3,
+      "notes": "Wrong bus memory supports the quiet care observation."
+    },
+    {
+      "item_id": "J054",
+      "score": 5,
+      "notes": "Staying awake after a stressful week makes the expressive gratitude deeply meaningful."
+    },
+    {
+      "item_id": "J072",
+      "score": 5,
+      "notes": "Northern lights road trip gives the expressive longing strong emotional value."
+    },
+    {
+      "item_id": "J080",
+      "score": 3,
+      "notes": "Cooking dinner memory anchors the understated comfort."
+    },
+    {
+      "item_id": "J077",
+      "score": 3,
+      "notes": "Train earphones memory grounds the detour theme."
+    },
+    {
+      "item_id": "J029",
+      "score": 3,
+      "notes": "Late shift cake memory fits the understated ease of being near them."
+    },
+    {
+      "item_id": "J014",
+      "score": 3,
+      "notes": "Secret handshake memory supports the playful time-consuming hobby joke."
+    },
+    {
+      "item_id": "J083",
+      "score": 3,
+      "notes": "Corn maze memory fits the playful tone."
+    },
+    {
+      "item_id": "J066",
+      "score": 3,
+      "notes": "Trail memory anchors the understated walk."
+    },
+    {
+      "item_id": "J065",
+      "score": 5,
+      "notes": "Spontaneous ferry trip memory adds rich emotional value to the expressive care theme."
+    },
+    {
+      "item_id": "J041",
+      "score": 3,
+      "notes": "Noodles and burned toast memory fits the playful spoiling joke."
+    },
+    {
+      "item_id": "J016",
+      "score": 3,
+      "notes": "Jacket memory supports the playful snack joke."
+    }
+  ]
+}

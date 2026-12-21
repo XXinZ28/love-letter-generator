@@ -1,0 +1,474 @@
+{
+  "status": "completed",
+  "passes": [
+    {
+      "pass": "pass_01",
+      "groups": {
+        "all": {
+          "originality": {
+            "first_draft": 1.6666666666666667,
+            "filtered": 1.6851851851851851,
+            "higher_tied_lower": [
+              1,
+              53,
+              0
+            ],
+            "difference": 0.01851851851851838
+          },
+          "domain_competence": {
+            "first_draft": 2.9814814814814814,
+            "filtered": 3,
+            "higher_tied_lower": [
+              1,
+              53,
+              0
+            ],
+            "difference": 0.0185185185185186
+          },
+          "value": {
+            "first_draft": 2.7962962962962963,
+            "filtered": 2.925925925925926,
+            "higher_tied_lower": [
+              10,
+              41,
+              3
+            ],
+            "difference": 0.12962962962962976
+          }
+        },
+        "adventure": {
+          "originality": {
+            "first_draft": 1.6666666666666667,
+            "filtered": 1.7222222222222223,
+            "higher_tied_lower": [
+              1,
+              17,
+              0
+            ],
+            "difference": 0.05555555555555558
+          },
+          "domain_competence": {
+            "first_draft": 3,
+            "filtered": 3,
+            "higher_tied_lower": [
+              0,
+              18,
+              0
+            ],
+            "difference": 0
+          },
+          "value": {
+            "first_draft": 2.9444444444444446,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              2,
+              14,
+              2
+            ],
+            "difference": 0.0
+          }
+        },
+        "care": {
+          "originality": {
+            "first_draft": 1.6666666666666667,
+            "filtered": 1.6666666666666667,
+            "higher_tied_lower": [
+              0,
+              18,
+              0
+            ],
+            "difference": 0.0
+          },
+          "domain_competence": {
+            "first_draft": 2.9444444444444446,
+            "filtered": 3,
+            "higher_tied_lower": [
+              1,
+              17,
+              0
+            ],
+            "difference": 0.05555555555555536
+          },
+          "value": {
+            "first_draft": 2.6666666666666665,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              5,
+              13,
+              0
+            ],
+            "difference": 0.2777777777777781
+          }
+        },
+        "closeness": {
+          "originality": {
+            "first_draft": 1.6666666666666667,
+            "filtered": 1.6666666666666667,
+            "higher_tied_lower": [
+              0,
+              18,
+              0
+            ],
+            "difference": 0.0
+          },
+          "domain_competence": {
+            "first_draft": 3,
+            "filtered": 3,
+            "higher_tied_lower": [
+              0,
+              18,
+              0
+            ],
+            "difference": 0
+          },
+          "value": {
+            "first_draft": 2.7777777777777777,
+            "filtered": 2.888888888888889,
+            "higher_tied_lower": [
+              3,
+              14,
+              1
+            ],
+            "difference": 0.11111111111111116
+          }
+        }
+      }
+    },
+    {
+      "pass": "pass_02",
+      "groups": {
+        "all": {
+          "originality": {
+            "first_draft": 2.740740740740741,
+            "filtered": 2.9814814814814814,
+            "higher_tied_lower": [
+              12,
+              42,
+              0
+            ],
+            "difference": 0.24074074074074048
+          },
+          "domain_competence": {
+            "first_draft": 4.203703703703703,
+            "filtered": 4.851851851851852,
+            "higher_tied_lower": [
+              15,
+              37,
+              2
+            ],
+            "difference": 0.6481481481481488
+          },
+          "value": {
+            "first_draft": 2.9074074074074074,
+            "filtered": 3.240740740740741,
+            "higher_tied_lower": [
+              13,
+              40,
+              1
+            ],
+            "difference": 0.3333333333333335
+          }
+        },
+        "adventure": {
+          "originality": {
+            "first_draft": 2.888888888888889,
+            "filtered": 3,
+            "higher_tied_lower": [
+              1,
+              17,
+              0
+            ],
+            "difference": 0.11111111111111116
+          },
+          "domain_competence": {
+            "first_draft": 4.722222222222222,
+            "filtered": 4.944444444444445,
+            "higher_tied_lower": [
+              2,
+              16,
+              0
+            ],
+            "difference": 0.22222222222222232
+          },
+          "value": {
+            "first_draft": 3.1666666666666665,
+            "filtered": 3.2222222222222223,
+            "higher_tied_lower": [
+              1,
+              16,
+              1
+            ],
+            "difference": 0.0555555555555558
+          }
+        },
+        "care": {
+          "originality": {
+            "first_draft": 2.6666666666666665,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              5,
+              13,
+              0
+            ],
+            "difference": 0.2777777777777781
+          },
+          "domain_competence": {
+            "first_draft": 4.0,
+            "filtered": 4.722222222222222,
+            "higher_tied_lower": [
+              6,
+              11,
+              1
+            ],
+            "difference": 0.7222222222222223
+          },
+          "value": {
+            "first_draft": 2.7777777777777777,
+            "filtered": 3.2222222222222223,
+            "higher_tied_lower": [
+              5,
+              13,
+              0
+            ],
+            "difference": 0.44444444444444464
+          }
+        },
+        "closeness": {
+          "originality": {
+            "first_draft": 2.6666666666666665,
+            "filtered": 3,
+            "higher_tied_lower": [
+              6,
+              12,
+              0
+            ],
+            "difference": 0.3333333333333335
+          },
+          "domain_competence": {
+            "first_draft": 3.888888888888889,
+            "filtered": 4.888888888888889,
+            "higher_tied_lower": [
+              7,
+              10,
+              1
+            ],
+            "difference": 1.0000000000000004
+          },
+          "value": {
+            "first_draft": 2.7777777777777777,
+            "filtered": 3.2777777777777777,
+            "higher_tied_lower": [
+              7,
+              11,
+              0
+            ],
+            "difference": 0.5
+          }
+        }
+      }
+    },
+    {
+      "pass": "pass_03",
+      "groups": {
+        "all": {
+          "originality": {
+            "first_draft": 2.7037037037037037,
+            "filtered": 2.888888888888889,
+            "higher_tied_lower": [
+              6,
+              47,
+              1
+            ],
+            "difference": 0.18518518518518512
+          },
+          "domain_competence": {
+            "first_draft": 2.8518518518518516,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              6,
+              47,
+              1
+            ],
+            "difference": 0.092592592592593
+          },
+          "value": {
+            "first_draft": 3.037037037037037,
+            "filtered": 3.2222222222222223,
+            "higher_tied_lower": [
+              6,
+              47,
+              1
+            ],
+            "difference": 0.18518518518518512
+          }
+        },
+        "adventure": {
+          "originality": {
+            "first_draft": 2.7777777777777777,
+            "filtered": 2.888888888888889,
+            "higher_tied_lower": [
+              1,
+              17,
+              0
+            ],
+            "difference": 0.11111111111111116
+          },
+          "domain_competence": {
+            "first_draft": 2.888888888888889,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              1,
+              17,
+              0
+            ],
+            "difference": 0.0555555555555558
+          },
+          "value": {
+            "first_draft": 3.111111111111111,
+            "filtered": 3.2222222222222223,
+            "higher_tied_lower": [
+              1,
+              17,
+              0
+            ],
+            "difference": 0.11111111111111116
+          }
+        },
+        "care": {
+          "originality": {
+            "first_draft": 2.666666666666667,
+            "filtered": 2.888888888888889,
+            "higher_tied_lower": [
+              2,
+              16,
+              0
+            ],
+            "difference": 0.22222222222222188
+          },
+          "domain_competence": {
+            "first_draft": 2.833333333333333,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              2,
+              16,
+              0
+            ],
+            "difference": 0.1111111111111116
+          },
+          "value": {
+            "first_draft": 3.0,
+            "filtered": 3.2222222222222223,
+            "higher_tied_lower": [
+              2,
+              16,
+              0
+            ],
+            "difference": 0.22222222222222232
+          }
+        },
+        "closeness": {
+          "originality": {
+            "first_draft": 2.6666666666666665,
+            "filtered": 2.888888888888889,
+            "higher_tied_lower": [
+              3,
+              14,
+              1
+            ],
+            "difference": 0.22222222222222232
+          },
+          "domain_competence": {
+            "first_draft": 2.8333333333333335,
+            "filtered": 2.9444444444444446,
+            "higher_tied_lower": [
+              3,
+              14,
+              1
+            ],
+            "difference": 0.11111111111111116
+          },
+          "value": {
+            "first_draft": 3.0,
+            "filtered": 3.2222222222222223,
+            "higher_tied_lower": [
+              3,
+              14,
+              1
+            ],
+            "difference": 0.22222222222222232
+          }
+        }
+      }
+    }
+  ],
+  "mean_across_passes": {
+    "all": {
+      "originality": {
+        "first_draft": 2.3703703703703702,
+        "filtered": 2.5185185185185186,
+        "difference": 0.148148148148148
+      },
+      "domain_competence": {
+        "first_draft": 3.3456790123456788,
+        "filtered": 3.5987654320987654,
+        "difference": 0.2530864197530868
+      },
+      "value": {
+        "first_draft": 2.9135802469135803,
+        "filtered": 3.1296296296296298,
+        "difference": 0.21604938271604945
+      }
+    },
+    "adventure": {
+      "originality": {
+        "first_draft": 2.4444444444444446,
+        "filtered": 2.537037037037037,
+        "difference": 0.09259259259259263
+      },
+      "domain_competence": {
+        "first_draft": 3.537037037037037,
+        "filtered": 3.6296296296296298,
+        "difference": 0.09259259259259271
+      },
+      "value": {
+        "first_draft": 3.074074074074074,
+        "filtered": 3.1296296296296298,
+        "difference": 0.05555555555555566
+      }
+    },
+    "care": {
+      "originality": {
+        "first_draft": 2.3333333333333335,
+        "filtered": 2.5,
+        "difference": 0.16666666666666666
+      },
+      "domain_competence": {
+        "first_draft": 3.259259259259259,
+        "filtered": 3.555555555555556,
+        "difference": 0.29629629629629645
+      },
+      "value": {
+        "first_draft": 2.814814814814815,
+        "filtered": 3.1296296296296298,
+        "difference": 0.31481481481481505
+      }
+    },
+    "closeness": {
+      "originality": {
+        "first_draft": 2.333333333333333,
+        "filtered": 2.5185185185185186,
+        "difference": 0.18518518518518526
+      },
+      "domain_competence": {
+        "first_draft": 3.240740740740741,
+        "filtered": 3.611111111111111,
+        "difference": 0.3703703703703705
+      },
+      "value": {
+        "first_draft": 2.8518518518518516,
+        "filtered": 3.1296296296296298,
+        "difference": 0.27777777777777785
+      }
+    }
+  }
+}

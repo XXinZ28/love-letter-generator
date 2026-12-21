@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-12-18T21:48:00.764874+00:00",
+  "requested_model": "gemini-3.5-flash-lite",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-18T21:48:00.765304+00:00",
+      "http_status": 503,
+      "finished_at_utc": "2026-12-18T21:48:34.202434+00:00"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-18T21:48:34.202466+00:00",
+      "http_status": 200,
+      "finished_at_utc": "2026-12-18T21:48:44.794477+00:00"
+    }
+  ],
+  "returned_model_version": "gemini-3.5-flash-lite",
+  "usage_metadata": {
+    "promptTokenCount": 11533,
+    "candidatesTokenCount": 4056,
+    "totalTokenCount": 15589,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 11533
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "finished_at_utc": "2026-12-18T21:48:44.797343+00:00"
+}

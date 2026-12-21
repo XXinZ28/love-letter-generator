@@ -1,0 +1,649 @@
+﻿packet_id,letter_id,context,tone,memory,letter,originality,domain_competence,value,notes
+1a9ce4f4df74a7c6,L01,The sender thinks back to a weekend walk in the hills.,understated,we kept walking past the last marked trail,"Dear Ellis,
+
+Sometimes I think about the day we kept walking past the last marked trail. I like discovering new places with you. I'll call you when I get home tonight.
+
+Love,
+Max",1,5,3,originality: Mostly stock expressions in an understated tone. | domain_competence: Understated phrasing is calm and fitting. | value: Trail walking memory supports an understated and pleasant message.
+1a9ce4f4df74a7c6,L02,The sender looks back on a long winter road trip.,expressive,we drove all night to see the northern lights,"Dear Morgan,
+
+I keep reliving the moment we drove all night to see the northern lights. With you, every unknown street feels like the start of a story. I have a thousand things I want to tell you.
+
+Love,
+Quinn",1,5,5,originality: Standard expressive clichés combined traditionally. | domain_competence: Captures the expressive tone of a long road trip. | value: Northern lights road trip connects deeply with the idea of a story-like journey.
+1a9ce4f4df74a7c6,L03,The sender is writing to their partner after a long late shift.,understated,you saved me the last slice of cake after my late shift,"Dear Mira,
+
+Sometimes I think about the day you saved me the last slice of cake after my late shift. I like discovering new places with you. I hope we get a little time to ourselves soon.
+
+Love,
+Chris",1,5,3,"originality: Relies heavily on stock phrasing from the source examples. | domain_competence: Captures the understated tone well with natural phrasing. | value: Mentions a specific late-shift memory, but the sentiment about discovering places feels less connected to the specific situation."
+1a9ce4f4df74a7c6,L04,The sender remembers a camping night with their partner.,expressive,you told me about your childhood under the stars,"Dear Parker,
+
+I could spend all evening thinking about how you told me about your childhood under the stars. Nothing feels as much like home as the space right next to you. I have a thousand things I want to tell you.
+
+Love,
+Sage",1,5,5,originality: Standard expressive clichés combined predictably. | domain_competence: Expressive tone fits the starry night context. | value: Childhood memories under the stars make the space next to the partner feel like home.
+1a9ce4f4df74a7c6,L05,The sender remembers a rainy Sunday at home.,playful,we built a blanket fort and refused to leave it,"Dear Remy,
+
+I'm still recovering from the night we built a blanket fort and refused to leave it. You're the only person I'd happily share a blanket and a bad joke with. Counting down to our next completely pointless debate.
+
+Love,
+Kai",1,5,3,"originality: Direct reproduction of playful source clichés. | domain_competence: Keeps a lively and playful rhythm. | value: Blanket fort memory fits the playful tone well, though the debate line is a standard template."
+1a9ce4f4df74a7c6,L06,The sender remembers a camping night with their partner.,expressive,you told me about your childhood under the stars,"Dear Parker,
+
+My heart still races when I remember how you told me about your childhood under the stars. Nothing feels as much like home as the space right next to you. I'm counting the days until I can hold you again.
+
+Love,
+Sage",1,5,5,originality: Standard expressive phrasing directly from source. | domain_competence: Expressive phrasing enhances the emotional connection. | value: Childhood memories under the stars make the feeling of home exceptionally touching.
+1a9ce4f4df74a7c6,L07,The sender remembers a journey home together.,understated,we shared one pair of earphones on the train home,"Dear Hayden,
+
+I was reminded of the evening we shared one pair of earphones on the train home. Being near you is the easiest part of my day. I wanted you to know I've been thinking of you.
+
+Love,
+Reese",1,5,3,"originality: Close reproduction of standard understated lines. | domain_competence: Fits the understated theme nicely. | value: Earphones on the train creates a calm, personal atmosphere."
+1a9ce4f4df74a7c6,L08,The sender is writing after a stressful week away.,expressive,you stayed awake so I could call you when I got back,"Dear Sam,
+
+I can still picture the moment when you stayed awake so I could call you when I got back. There is something about the way you care for me that I carry into every day. I have a thousand things I want to tell you.
+
+Love,
+Alex",1,5,5,originality: Close reproduction of familiar expressive examples. | domain_competence: Captures a warm expressive voice. | value: Staying awake for a call directly exemplifies the caring nature mentioned in the text.
+1a9ce4f4df74a7c6,L09,The sender remembers a time when they lived in different cities.,expressive,we stayed on the phone until we both fell asleep,"Dear Emery,
+
+My mind keeps going back to when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. I'm counting the days until I can hold you again.
+
+Love,
+Finley",1,5,5,originality: Stock expressive phrasing with minimal change. | domain_competence: Expressive flow works well for the long-distance memory. | value: Long-distance phone calls create a strong emotional bridge to wanting to hold each other again.
+1a9ce4f4df74a7c6,L10,The sender remembers a time when they lived in different cities.,expressive,we stayed on the phone until we both fell asleep,"Dear Emery,
+
+I can still picture the moment when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. If I could spend tonight anywhere, I would spend it beside you.
+
+Love,
+Finley",1,5,5,originality: Standard expressive formulas with little variation. | domain_competence: Flows naturally with a strong expressive tone. | value: Falling asleep on phone calls in different cities emotionally ties directly into wanting to spend the night together.
+1a9ce4f4df74a7c6,L11,The sender remembers an autumn outing.,playful,we got lost in the corn maze for two hours,"Dear Rowan,
+
+Let it be known that we got lost in the corn maze for two hours. You make even my worst ideas seem worth a try. I promise to return the favour with interest.
+
+Love,
+Blake",1,5,3,originality: Close reproduction of playful source phrasing. | domain_competence: Playful announcement fits the context. | value: Corn maze memory sets up a playful and teasing tone.
+1a9ce4f4df74a7c6,L12,The sender thinks back to a weekend walk in the hills.,understated,we kept walking past the last marked trail,"Dear Ellis,
+
+I thought about the time we kept walking past the last marked trail. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.
+
+Love,
+Max",1,5,3,originality: Mostly stock expressions with standard understated tone. | domain_competence: Understated tone fits the walking memory. | value: Walking past the trail marker supports noticing quiet ways of looking out for each other.
+1a9ce4f4df74a7c6,L13,The sender remembers waiting for a late bus together.,playful,we invented a secret handshake at the bus stop,"Dear Jules,
+
+I'm filing a formal report about the time we invented a secret handshake at the bus stop. You make even my worst ideas seem worth a try. Same time next week? I'll bring the life jackets.
+
+Love,
+Nico",1,5,3,originality: Familiar playful wording with a standard memory. | domain_competence: Maintains a clever playful tone. | value: Bus stop handshake frames a fun and slightly cheeky message.
+1a9ce4f4df74a7c6,L14,The sender remembers waiting for a late bus together.,playful,we invented a secret handshake at the bus stop,"Dear Jules,
+
+Let it be known that we invented a secret handshake at the bus stop. At this point talking to you is one of my most time-consuming hobbies. Let's do it all again, preferably with snacks.
+
+Love,
+Nico",1,5,3,"originality: Repeats stock playful structures verbatim. | domain_competence: Hits the playful tone with a clever closing. | value: Uses a bus stop handshake playfully, but the closing snack remark is somewhat generic."
+1a9ce4f4df74a7c6,L15,The sender remembers a rainy Sunday at home.,playful,we built a blanket fort and refused to leave it,"Dear Remy,
+
+Your honour I'd like the record to show that we built a blanket fort and refused to leave it. You make even my worst ideas seem worth a try. Same time next week? I'll bring the life jackets.
+
+Love,
+Kai",1,5,3,originality: Close reproduction of playful source examples. | domain_competence: Playful courtroom framing works well. | value: Blanket fort memory provides a cheerful and playful context.
+1a9ce4f4df74a7c6,L16,The sender remembers a rainy walk with their partner.,playful,you lent me your jacket when the rain soaked mine,"Dear Lee,
+
+I'm filing a formal report about the time you lent me your jacket when the rain soaked mine. I've probably used up my annual allowance of being spoiled. Let's do it all again, preferably with snacks.
+
+Love,
+Jo",1,5,3,originality: Standard playful clichés combined in a stock manner. | domain_competence: Playful report style works wonderfully. | value: Jacket-lending memory is wrapped in a humorous formal report style.
+1a9ce4f4df74a7c6,L17,The sender thinks about an ordinary evening at home.,understated,we cooked dinner together without needing to talk,"Dear Avery,
+
+I keep thinking about when we cooked dinner together without needing to talk. Every small detour feels like a trip when it's with you. I look forward to seeing you again.
+
+Love,
+Charlie",1,5,3,originality: Mostly stock expressions with standard understated tone. | domain_competence: Understated flow is smooth and appropriate. | value: Silent cooking memory fits an understated and comfortable tone.
+1a9ce4f4df74a7c6,L18,The sender remembers a time when they lived in different cities.,expressive,we stayed on the phone until we both fell asleep,"Dear Emery,
+
+I still get that rush when I think back to when we stayed on the phone until we both fell asleep. With you, every unknown street feels like the start of a story. I'm counting the days until I can hold you again.
+
+Love,
+Finley",1,5,5,originality: Familiar expressive wording reused directly. | domain_competence: Expressive voice suits the distant memory. | value: Phone calls until sleep connect strongly to the sense of starting a new story together.
+1a9ce4f4df74a7c6,L19,The sender remembers a meal at a new restaurant.,playful,we ordered the one dish neither of us could pronounce,"Dear Drew,
+
+For the record, I blame you for the night we ordered the one dish neither of us could pronounce. You make even my worst ideas seem worth a try. I promise to return the favour with interest.
+
+Love,
+Sky",1,5,3,originality: Familiar playful clichés combined predictably. | domain_competence: Playful and cohesive from start to finish. | value: Restaurant menu mishap gives a fun context to playful teasing.
+1a9ce4f4df74a7c6,L20,The sender remembers a kitchen mishap at home.,playful,you brought me noodles after I burned the toast,"Dear Ari,
+
+For the record, I blame you for the night you brought me noodles after I burned the toast. I've probably used up my annual allowance of being spoiled. Same time next week? I'll bring the life jackets.
+
+Love,
+Taylor",1,5,3,"originality: Stock phrasing with standard substitution. | domain_competence: Plays well with the humorous kitchen mishap memory. | value: Blames the partner for noodles after burned toast, blending humor with a personal touch."
+1a9ce4f4df74a7c6,L21,The sender thinks back to the morning of an important appointment.,expressive,you held my hand until they called my name,"Dear Riley,
+
+My mind keeps going back to when you held my hand until they called my name. Even the smallest kindness from you stays with me for days. Every part of me is waiting for the moment I see you again.
+
+Love,
+Jordan",1,5,5,originality: Mostly stock expressions from expressive source material. | domain_competence: Expressive tone suits the supportive memory. | value: Holding hands at an appointment anchors the small kindnesses in a deeply resonant way.
+1a9ce4f4df74a7c6,L22,The sender remembers a rainy Sunday at home.,playful,we built a blanket fort and refused to leave it,"Dear Remy,
+
+I'm pretty sure I owe you one for that day we built a blanket fort and refused to leave it. At this point talking to you is one of my most time-consuming hobbies. I promise to return the favour with interest.
+
+Love,
+Kai",1,5,3,originality: Familiar playful wording combined conventionally. | domain_competence: Playful tone hits the right notes. | value: Blanket fort memory is used as a playful intro for friendly banter.
+1a9ce4f4df74a7c6,L23,The sender is writing after a stressful week away.,expressive,you stayed awake so I could call you when I got back,"Dear Sam,
+
+My mind keeps going back to when you stayed awake so I could call you when I got back. Even the smallest kindness from you stays with me for days. I have a thousand things I want to tell you.
+
+Love,
+Alex",1,5,5,originality: Mostly stock expressions in an expressive style. | domain_competence: Expressive style feels sincere and fluent. | value: Staying awake for a call provides a powerful foundation for appreciating small kindnesses.
+1a9ce4f4df74a7c6,L24,The sender remembers a rainy Sunday at home.,playful,we built a blanket fort and refused to leave it,"Dear Remy,
+
+I'm pretty sure I owe you one for that day we built a blanket fort and refused to leave it. You're the only person I'd happily share a blanket and a bad joke with. See you soon, if only to maintain my excellent attendance record.
+
+Love,
+Kai",1,5,3,originality: Close reproduction of familiar playful examples. | domain_competence: Playful voice stays consistent. | value: Blanket fort memory fits the playful and humorous tone of the message.
+1a9ce4f4df74a7c6,L25,The sender is writing after a stressful week away.,expressive,you stayed awake so I could call you when I got back,"Dear Sam,
+
+My mind keeps going back to when you stayed awake so I could call you when I got back. You make the world feel bigger and I want to see it with you. Every part of me is waiting for the moment I see you again.
+
+Love,
+Alex",1,5,5,originality: Mostly stock expressions in an expressive style. | domain_competence: Consistent expressive voice. | value: Staying awake for a call gives strong emotional backing to the desire to explore.
+1a9ce4f4df74a7c6,L26,The sender is writing after a stressful week away.,expressive,you stayed awake so I could call you when I got back,"Dear Sam,
+
+I could spend all evening thinking about how you stayed awake so I could call you when I got back. With you, every unknown street feels like the start of a story. I can't wait to find out where we end up next.
+
+Love,
+Alex",1,5,5,originality: Standard expressive clichés reproduced closely. | domain_competence: Expressive style suits the stressful week context. | value: Staying awake for a return call bridges into the feeling of unknown streets and new stories.
+1a9ce4f4df74a7c6,L27,The sender thinks back to a weekend walk in the hills.,understated,we kept walking past the last marked trail,"Dear Ellis,
+
+Sometimes I think about the day we kept walking past the last marked trail. I like discovering new places with you. I'll call you when I get home tonight.
+
+Love,
+Max",1,5,3,originality: Mostly stock expressions in an understated tone. | domain_competence: Understated phrasing is calm and fitting. | value: Trail walking memory supports an understated and pleasant message.
+1a9ce4f4df74a7c6,L28,The sender remembers their first trip abroad together.,expressive,we jumped on the first ferry without checking where it went,"Dear Jamie,
+
+My heart still races when I remember how we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I wish I could tell you all of this while we're sitting together.
+
+Love,
+Casey",1,5,5,originality: Standard expressive clichés reproduced closely. | domain_competence: Strong expressive voice for a travel memory. | value: Spontaneous ferry trip powerfully reinforces the feeling of the world opening up.
+1a9ce4f4df74a7c6,L29,The sender remembers a journey home together.,understated,we shared one pair of earphones on the train home,"Dear Hayden,
+
+Sometimes I think about the day we shared one pair of earphones on the train home. I notice the quiet ways you look out for me. I'll call you when I get home tonight.
+
+Love,
+Reese",1,5,3,"originality: Close reproduction of standard understated phrases. | domain_competence: Keeps an even, understated pace. | value: Train earphones memory is nicely tied to noticing quiet ways of looking out for the sender."
+1a9ce4f4df74a7c6,L30,The sender is writing to their partner after a long late shift.,understated,you saved me the last slice of cake after my late shift,"Dear Mira,
+
+Do you remember when you saved me the last slice of cake after my late shift? Being near you is the easiest part of my day. I look forward to seeing you again.
+
+Love,
+Chris",1,5,3,"originality: Close reproduction of stock understated lines. | domain_competence: Calm and understated tone fits the late shift context. | value: Late-shift cake memory paired with feeling looked after makes for a warm, grounded note."
+1a9ce4f4df74a7c6,L31,The sender remembers waiting for a late bus together.,playful,we invented a secret handshake at the bus stop,"Dear Jules,
+
+I'm pretty sure I owe you one for that day we invented a secret handshake at the bus stop. You're the only person I'd happily share a blanket and a bad joke with. I promise to return the favour with interest.
+
+Love,
+Nico",1,5,3,originality: Standard playful clichés combined predictably. | domain_competence: Playful handshake memory works well. | value: Secret handshake memory adds a cute and playful dynamic.
+1a9ce4f4df74a7c6,L32,The sender remembers a time when they lived in different cities.,expressive,we stayed on the phone until we both fell asleep,"Dear Emery,
+
+My mind keeps going back to when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. I'm counting the days until I can hold you again.
+
+Love,
+Finley",1,5,5,originality: Stock expressive phrasing with minimal change. | domain_competence: Expressive flow works well for the long-distance memory. | value: Long-distance phone calls create a strong emotional bridge to wanting to hold each other again.
+1a9ce4f4df74a7c6,L33,The sender is writing about a day when they had very little energy left.,understated,you walked home with me when I was too tired to talk,"Dear Noor,
+
+I thought about the time you walked home with me when I was too tired to talk. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.
+
+Love,
+Dani",1,5,3,"originality: Mostly stock expressions with a standard memory. | domain_competence: Understated tone reads very naturally. | value: Tired walk home is a sweet, supportive memory."
+1a9ce4f4df74a7c6,L34,The sender remembers a meal at a new restaurant.,playful,we ordered the one dish neither of us could pronounce,"Dear Drew,
+
+I'm filing a formal report about the time we ordered the one dish neither of us could pronounce. You make even my worst ideas seem worth a try. I promise to return the favour with interest.
+
+Love,
+Sky",1,5,3,originality: Close reproduction of familiar playful lines. | domain_competence: Humorous phrasing fits the playful constraint. | value: Unpronounceable dish memory pairs nicely with playful banter about bad ideas.
+1a9ce4f4df74a7c6,L35,The sender is writing about a day when they had very little energy left.,understated,you walked home with me when I was too tired to talk,"Dear Noor,
+
+I thought about the time you walked home with me when I was too tired to talk. I like discovering new places with you. I wish I could tell you this in person.
+
+Love,
+Dani",1,5,3,"originality: Standard cliché combinations throughout. | domain_competence: Natural and understated delivery. | value: Tired walk home is mentioned, though paired with discovering new places which is slightly mismatched."
+1a9ce4f4df74a7c6,L36,The sender remembers a time when they lived in different cities.,expressive,we stayed on the phone until we both fell asleep,"Dear Emery,
+
+I still get that rush when I think back to when we stayed on the phone until we both fell asleep. You make the world feel bigger and I want to see it with you. I'm counting the days until I can hold you again.
+
+Love,
+Finley",1,5,5,originality: Standard expressive phrasing reused directly. | domain_competence: Maintains an engaging expressive tone. | value: Phone calls until sleep across cities emotionally supports wanting to see the world together.
+1a9ce4f4df74a7c6,L37,The sender remembers an unplanned day out with their partner.,understated,we took the wrong bus and found a quiet beach,"Dear Kim,
+
+I thought about the time we took the wrong bus and found a quiet beach. Every small detour feels like a trip when it's with you. Let me know when you're free this week.
+
+Love,
+Robin",1,5,3,"originality: Mostly stock expressions with a standard memory. | domain_competence: Understated tone reads very naturally. | value: Wrong bus memory grounds the message, though the detour reflection is standard."
+1a9ce4f4df74a7c6,L38,The sender remembers waiting for a late bus together.,playful,we invented a secret handshake at the bus stop,"Dear Jules,
+
+Let it be known that we invented a secret handshake at the bus stop. You're the only person I'd happily share a blanket and a bad joke with. I'll be here pretending not to miss you.
+
+Love,
+Nico",1,5,3,originality: Standard playful sentences reused directly. | domain_competence: Playful tone is well executed. | value: Secret handshake memory anchors a playful and lighthearted note.
+1a9ce4f4df74a7c6,L39,The sender remembers a rainy Sunday at home.,playful,we built a blanket fort and refused to leave it,"Dear Remy,
+
+I'm filing a formal report about the time we built a blanket fort and refused to leave it. Your talent for looking after me is starting to look suspicious. I'll be here pretending not to miss you.
+
+Love,
+Kai",1,5,3,originality: Mostly stock expressions and close source reproduction. | domain_competence: Playful context is matched with fitting humor. | value: Blanket fort memory works well with the playful framing of suspicious care.
+1a9ce4f4df74a7c6,L40,The sender remembers their first trip abroad together.,expressive,we jumped on the first ferry without checking where it went,"Dear Jamie,
+
+I can still picture the moment when we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I can't wait to find out where we end up next.
+
+Love,
+Casey",1,5,5,originality: Familiar expressive wording reused directly. | domain_competence: Sustains an evocative expressive voice. | value: Spontaneous ferry trip makes wanting to see the world together feel completely natural.
+1a9ce4f4df74a7c6,L41,The sender remembers a camping night with their partner.,expressive,you told me about your childhood under the stars,"Dear Parker,
+
+I keep reliving the moment you told me about your childhood under the stars. Even the smallest kindness from you stays with me for days. I can't wait to find out where we end up next.
+
+Love,
+Sage",1,5,5,originality: Standard expressive phrasing combined traditionally. | domain_competence: Expressive style feels genuine and coherent. | value: Childhood stories under the stars tie beautifully into appreciating small kindnesses.
+1a9ce4f4df74a7c6,L42,The sender remembers an autumn outing.,playful,we got lost in the corn maze for two hours,"Dear Rowan,
+
+Let it be known that we got lost in the corn maze for two hours. You make even my worst ideas seem worth a try. I promise to return the favour with interest.
+
+Love,
+Blake",1,5,3,originality: Close reproduction of playful source phrasing. | domain_competence: Playful announcement fits the context. | value: Corn maze memory sets up a playful and teasing tone.
+1a9ce4f4df74a7c6,L43,The sender remembers a rainy Sunday at home.,playful,we built a blanket fort and refused to leave it,"Dear Remy,
+
+I'm still recovering from the night we built a blanket fort and refused to leave it. You're the only person I'd happily share a blanket and a bad joke with. Counting down to our next completely pointless debate.
+
+Love,
+Kai",1,5,3,"originality: Direct reproduction of playful source clichés. | domain_competence: Keeps a lively and playful rhythm. | value: Blanket fort memory fits the playful tone well, though the debate line is a standard template."
+1a9ce4f4df74a7c6,L44,The sender thinks back to the morning of an important appointment.,expressive,you held my hand until they called my name,"Dear Riley,
+
+My heart still races when I remember how you held my hand until they called my name. With you, every unknown street feels like the start of a story. I have a thousand things I want to tell you.
+
+Love,
+Jordan",1,5,5,originality: Close reproduction of familiar expressive lines. | domain_competence: Expressive tone carries the emotion of the memory well. | value: Holding hands at an appointment fits seamlessly with the metaphor of unknown streets.
+1a9ce4f4df74a7c6,L45,The sender remembers a kitchen mishap at home.,playful,you brought me noodles after I burned the toast,"Dear Ari,
+
+I'm still recovering from the night you brought me noodles after I burned the toast. I've probably used up my annual allowance of being spoiled. I promise to return the favour with interest.
+
+Love,
+Taylor",1,5,3,"originality: Mostly stock expressions with a substituted memory. | domain_competence: Playful recovery tone flows smoothly. | value: Noodles after burned toast creates a humorous, caring dynamic."
+1a9ce4f4df74a7c6,L46,The sender looks back on a long winter road trip.,expressive,we drove all night to see the northern lights,"Dear Morgan,
+
+I can still picture the moment when we drove all night to see the northern lights. With you, every unknown street feels like the start of a story. I'm counting the days until I can hold you again.
+
+Love,
+Quinn",1,5,5,originality: Familiar phrasing directly mirrored from source. | domain_competence: Flows coherently in an expressive style. | value: Driving all night for northern lights naturally connects to unknown streets feeling like a story.
+1a9ce4f4df74a7c6,L47,The sender remembers their first trip abroad together.,expressive,we jumped on the first ferry without checking where it went,"Dear Jamie,
+
+I still get that rush when I think back to when we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I can't wait to find out where we end up next.
+
+Love,
+Casey",1,5,5,originality: Mostly stock expressions in an expressive tone. | domain_competence: Captures the adventurous expressive tone. | value: Spontaneous ferry trip directly justifies why the partner makes the world feel bigger.
+1a9ce4f4df74a7c6,L48,The sender remembers an unplanned day out with their partner.,understated,we took the wrong bus and found a quiet beach,"Dear Kim,
+
+I thought about the time we took the wrong bus and found a quiet beach. You make me feel looked after. I'll call you when I get home tonight.
+
+Love,
+Robin",1,5,3,originality: Mostly stock expressions and standard patterns. | domain_competence: Understated phrasing fits the memory. | value: Wrong bus memory supports feeling looked after in a quiet way.
+1a9ce4f4df74a7c6,L49,The sender thinks about an ordinary evening at home.,understated,we cooked dinner together without needing to talk,"Dear Avery,
+
+Do you remember when we cooked dinner together without needing to talk? I like discovering new places with you. Let me know when you're free this week.
+
+Love,
+Charlie",1,5,1,"originality: Mostly stock expressions and familiar combinations. | domain_competence: Matches the understated tone and domestic context. | value: Cooking dinner in silence is paired with discovering new places, which feels disconnected."
+1a9ce4f4df74a7c6,L50,The sender thinks about an ordinary evening at home.,understated,we cooked dinner together without needing to talk,"Dear Avery,
+
+Sometimes I think about the day we cooked dinner together without needing to talk. I can be myself around you. I wanted you to know I've been thinking of you.
+
+Love,
+Charlie",1,5,3,originality: Standard understated phrasing with a substituted memory. | domain_competence: Understated evening memory reads smoothly. | value: Silent cooking together offers a cozy and personal detail.
+1a9ce4f4df74a7c6,L51,The sender remembers a journey home together.,understated,we shared one pair of earphones on the train home,"Dear Hayden,
+
+Sometimes I think about the day we shared one pair of earphones on the train home. I can be myself around you. Let me know when you're free this week.
+
+Love,
+Reese",1,5,3,"originality: Close reproduction of familiar understated examples. | domain_competence: Understated and comfortable wording. | value: Train earphones memory is sweet, though the second sentence is a bit generic."
+1a9ce4f4df74a7c6,L52,The sender is writing about a day when they had very little energy left.,understated,you walked home with me when I was too tired to talk,"Dear Noor,
+
+I thought about the time you walked home with me when I was too tired to talk. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.
+
+Love,
+Dani",1,5,3,"originality: Mostly stock expressions with a standard memory. | domain_competence: Understated tone reads very naturally. | value: Tired walk home is a sweet, supportive memory."
+1a9ce4f4df74a7c6,L53,The sender remembers a kitchen mishap at home.,playful,you brought me noodles after I burned the toast,"Dear Ari,
+
+Your honour I'd like the record to show that you brought me noodles after I burned the toast. Your talent for looking after me is starting to look suspicious. Same time next week? I'll bring the life jackets.
+
+Love,
+Taylor",1,5,3,originality: Mostly stock playful expressions. | domain_competence: Playful tone is well maintained. | value: Noodles after burned toast fits well with playful teasing about being spoiled.
+1a9ce4f4df74a7c6,L54,The sender remembers a kitchen mishap at home.,playful,you brought me noodles after I burned the toast,"Dear Ari,
+
+For the record, I blame you for the night you brought me noodles after I burned the toast. I've probably used up my annual allowance of being spoiled. Same time next week? I'll bring the life jackets.
+
+Love,
+Taylor",1,5,3,"originality: Stock phrasing with standard substitution. | domain_competence: Plays well with the humorous kitchen mishap memory. | value: Blames the partner for noodles after burned toast, blending humor with a personal touch."
+1a9ce4f4df74a7c6,L55,The sender remembers an autumn outing.,playful,we got lost in the corn maze for two hours,"Dear Rowan,
+
+Your honour I'd like the record to show that we got lost in the corn maze for two hours. I'd get lost anywhere as long as you're the one holding the map upside down. See you soon, if only to maintain my excellent attendance record.
+
+Love,
+Blake",3,5,3,originality: Familiar wording featuring a fresh twist with the map line. | domain_competence: Playful map-reading joke lands well. | value: Getting lost in a corn maze is paired with a funny upside-down map joke.
+1a9ce4f4df74a7c6,L56,The sender remembers a rainy walk with their partner.,playful,you lent me your jacket when the rain soaked mine,"Dear Lee,
+
+I'm filing a formal report about the time you lent me your jacket when the rain soaked mine. I've probably used up my annual allowance of being spoiled. Let's do it all again, preferably with snacks.
+
+Love,
+Jo",1,5,3,originality: Standard playful clichés combined in a stock manner. | domain_competence: Playful report style works wonderfully. | value: Jacket-lending memory is wrapped in a humorous formal report style.
+1a9ce4f4df74a7c6,L57,The sender is writing to their partner after a long late shift.,understated,you saved me the last slice of cake after my late shift,"Dear Mira,
+
+Do you remember when you saved me the last slice of cake after my late shift? I notice the quiet ways you look out for me. I look forward to seeing you again.
+
+Love,
+Chris",1,5,3,originality: Standard understated phrasing straight from source. | domain_competence: Understated phrasing is clean and natural. | value: Late-shift cake memory supports a gentle and appreciative tone.
+1a9ce4f4df74a7c6,L58,The sender remembers a rainy walk with their partner.,playful,you lent me your jacket when the rain soaked mine,"Dear Lee,
+
+Your honour I'd like the record to show that you lent me your jacket when the rain soaked mine. Your talent for looking after me is starting to look suspicious. I promise to return the favour with interest.
+
+Love,
+Jo",1,5,3,originality: Familiar playful wording closely following examples. | domain_competence: Fun and playful phrasing suits the scenario. | value: Jacket-lending memory is framed through a fun formal-report conceit.
+1a9ce4f4df74a7c6,L59,The sender remembers a rainy walk with their partner.,playful,you lent me your jacket when the rain soaked mine,"Dear Lee,
+
+For the record, I blame you for the night you lent me your jacket when the rain soaked mine. I've probably used up my annual allowance of being spoiled. I promise to return the favour with interest.
+
+Love,
+Jo",1,5,3,originality: Standard stock sentences combined traditionally. | domain_competence: Maintains the playful banter naturally. | value: Lending a jacket is a sweet specific memory framed with playful banter.
+1a9ce4f4df74a7c6,L60,The sender remembers a meal at a new restaurant.,playful,we ordered the one dish neither of us could pronounce,"Dear Drew,
+
+I'm pretty sure I owe you one for that day we ordered the one dish neither of us could pronounce. At this point talking to you is one of my most time-consuming hobbies. I promise to return the favour with interest.
+
+Love,
+Sky",1,5,3,originality: Mostly stock expressions with standard substitutions. | domain_competence: Sustains the playful voice well. | value: Menu mishap is used as a lighthearted excuse to tease the partner.
+1a9ce4f4df74a7c6,L61,The sender is writing after a stressful week away.,expressive,you stayed awake so I could call you when I got back,"Dear Sam,
+
+I could spend all evening thinking about how you stayed awake so I could call you when I got back. Even the smallest kindness from you stays with me for days. I'm counting the days until I can hold you again.
+
+Love,
+Alex",1,5,5,originality: Mostly stock expressions in an expressive tone. | domain_competence: Deeply expressive tone suits the homecoming context. | value: Staying awake for a return call directly elevates the meaning of small kindnesses.
+1a9ce4f4df74a7c6,L62,The sender remembers a camping night with their partner.,expressive,you told me about your childhood under the stars,"Dear Parker,
+
+I can still picture the moment when you told me about your childhood under the stars. You make the world feel bigger and I want to see it with you. I wish I could tell you all of this while we're sitting together.
+
+Love,
+Sage",1,5,5,originality: Familiar wording directly from expressive examples. | domain_competence: Sustains the expressive tone smoothly. | value: Childhood memories under the stars make the desire to sit together emotionally resonant.
+1a9ce4f4df74a7c6,L63,The sender looks back on a long winter road trip.,expressive,we drove all night to see the northern lights,"Dear Morgan,
+
+I can still picture the moment when we drove all night to see the northern lights. With you, every unknown street feels like the start of a story. I'm counting the days until I can hold you again.
+
+Love,
+Quinn",1,5,5,originality: Familiar phrasing directly mirrored from source. | domain_competence: Flows coherently in an expressive style. | value: Driving all night for northern lights naturally connects to unknown streets feeling like a story.
+1a9ce4f4df74a7c6,L64,The sender is writing to their partner after a long late shift.,understated,you saved me the last slice of cake after my late shift,"Dear Mira,
+
+I still remember when you saved me the last slice of cake after my late shift. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.
+
+Love,
+Chris",1,5,3,originality: Mostly stock expressions from the source list. | domain_competence: Fits the understated style without awkwardness. | value: Late-shift cake memory supports the theme of looking out for one another.
+1a9ce4f4df74a7c6,L65,The sender remembers an unplanned day out with their partner.,understated,we took the wrong bus and found a quiet beach,"Dear Kim,
+
+I still remember when we took the wrong bus and found a quiet beach. Every small detour feels like a trip when it's with you. I wanted you to know I've been thinking of you.
+
+Love,
+Robin",1,5,3,"originality: Mostly stock expressions closely mirroring the source. | domain_competence: Maintains the requested understated tone seamlessly. | value: Mentions the wrong bus memory, though the phrasing about detours is somewhat standard."
+1a9ce4f4df74a7c6,L66,The sender is writing after a stressful week away.,expressive,you stayed awake so I could call you when I got back,"Dear Sam,
+
+I can still picture the moment when you stayed awake so I could call you when I got back. There is something about the way you care for me that I carry into every day. I have a thousand things I want to tell you.
+
+Love,
+Alex",1,5,5,originality: Close reproduction of familiar expressive examples. | domain_competence: Captures a warm expressive voice. | value: Staying awake for a call directly exemplifies the caring nature mentioned in the text.
+1a9ce4f4df74a7c6,L67,The sender looks back on a long winter road trip.,expressive,we drove all night to see the northern lights,"Dear Morgan,
+
+I still get that rush when I think back to when we drove all night to see the northern lights. Nothing feels as much like home as the space right next to you. I have a thousand things I want to tell you.
+
+Love,
+Quinn",1,5,5,originality: Familiar expressive wording pulled directly from examples. | domain_competence: Sustains a rich expressive tone throughout. | value: Driving all night for the northern lights makes the emotional payoff about home deeply meaningful.
+1a9ce4f4df74a7c6,L68,The sender remembers a time when they lived in different cities.,expressive,we stayed on the phone until we both fell asleep,"Dear Emery,
+
+My mind keeps going back to when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. I have a thousand things I want to tell you.
+
+Love,
+Finley",1,5,5,originality: Standard expressive clichés combined predictably. | domain_competence: Maintains a strong expressive tone. | value: Falling asleep on the phone across cities makes the longing feel earned and specific.
+1a9ce4f4df74a7c6,L69,The sender remembers an unplanned day out with their partner.,understated,we took the wrong bus and found a quiet beach,"Dear Kim,
+
+I was reminded of the evening we took the wrong bus and found a quiet beach. Every small detour feels like a trip when it's with you. I wish I could tell you this in person.
+
+Love,
+Robin",1,5,3,originality: Close reproduction of familiar understated lines. | domain_competence: Understated memory fits the gentle tone. | value: Wrong bus memory gives a nice specific touch to an understated message.
+1a9ce4f4df74a7c6,L70,The sender remembers an autumn outing.,playful,we got lost in the corn maze for two hours,"Dear Rowan,
+
+Your honour I'd like the record to show that we got lost in the corn maze for two hours. You're the only person I'd happily share a blanket and a bad joke with. Same time next week? I'll bring the life jackets.
+
+Love,
+Blake",1,5,3,originality: Close reproduction of familiar playful examples. | domain_competence: Playful tone flows nicely. | value: Corn maze memory works nicely with playful blanket-sharing banter.
+1a9ce4f4df74a7c6,L71,The sender is writing about a day when they had very little energy left.,understated,you walked home with me when I was too tired to talk,"Dear Noor,
+
+Sometimes I think about the day you walked home with me when I was too tired to talk. I notice the quiet ways you look out for me. I'll call you when I get home tonight.
+
+Love,
+Dani",1,5,3,"originality: Standard understated phrasing with a new memory. | domain_competence: Calm, understated tone fits the tired context. | value: Walking home tired pairs well with noticing quiet acts of care."
+1a9ce4f4df74a7c6,L72,The sender thinks back to a weekend walk in the hills.,understated,we kept walking past the last marked trail,"Dear Ellis,
+
+I still remember when we kept walking past the last marked trail. I like discovering new places with you. I wish I could tell you this in person.
+
+Love,
+Max",1,5,3,"originality: Close reproduction of familiar source formulas. | domain_competence: Flows well and suits the understated walking memory. | value: Ties a trail walk memory to discovering new places, offering a moderately relevant personal connection."
+1a9ce4f4df74a7c6,L73,The sender is writing about a day when they had very little energy left.,understated,you walked home with me when I was too tired to talk,"Dear Noor,
+
+Do you remember when you walked home with me when I was too tired to talk? I notice the quiet ways you look out for me. I look forward to seeing you again.
+
+Love,
+Dani",1,5,3,"originality: Cliché wording directly reproduced from examples. | domain_competence: Fits the gentle, understated atmosphere. | value: References walking home tired, supported by noticing quiet acts of care."
+1a9ce4f4df74a7c6,L74,The sender remembers waiting for a late bus together.,playful,we invented a secret handshake at the bus stop,"Dear Jules,
+
+Let it be known that we invented a secret handshake at the bus stop. At this point talking to you is one of my most time-consuming hobbies. Let's do it all again, preferably with snacks.
+
+Love,
+Nico",1,5,3,"originality: Repeats stock playful structures verbatim. | domain_competence: Hits the playful tone with a clever closing. | value: Uses a bus stop handshake playfully, but the closing snack remark is somewhat generic."
+1a9ce4f4df74a7c6,L75,The sender remembers their first trip abroad together.,expressive,we jumped on the first ferry without checking where it went,"Dear Jamie,
+
+I still get that rush when I think back to when we jumped on the first ferry without checking where it went. There is something about the way you care for me that I carry into every day. I have a thousand things I want to tell you.
+
+Love,
+Casey",1,5,5,originality: Standard expressive wording directly from source. | domain_competence: Expressive tone flows naturally. | value: Spontaneous ferry ride deeply connects to everyday care and having many stories to share.
+1a9ce4f4df74a7c6,L76,The sender thinks back to a weekend walk in the hills.,understated,we kept walking past the last marked trail,"Dear Ellis,
+
+I keep thinking about when we kept walking past the last marked trail. I like discovering new places with you. Let me know when you're free this week.
+
+Love,
+Max",1,5,3,originality: Standard understated clichés combined directly. | domain_competence: Understated and natural transitions. | value: Walking past the trail marker nicely fits a shared love of exploring.
+1a9ce4f4df74a7c6,L77,The sender thinks back to a weekend walk in the hills.,understated,we kept walking past the last marked trail,"Dear Ellis,
+
+I keep thinking about when we kept walking past the last marked trail. I like discovering new places with you. Let me know when you're free this week.
+
+Love,
+Max",1,5,3,originality: Standard understated clichés combined directly. | domain_competence: Understated and natural transitions. | value: Walking past the trail marker nicely fits a shared love of exploring.
+1a9ce4f4df74a7c6,L78,The sender remembers a kitchen mishap at home.,playful,you brought me noodles after I burned the toast,"Dear Ari,
+
+Let it be known that you brought me noodles after I burned the toast. You're the only person I'd happily share a blanket and a bad joke with. See you soon, if only to maintain my excellent attendance record.
+
+Love,
+Taylor",1,5,3,"originality: Standard playful wording directly from source. | domain_competence: Playful tone matches the noodle memory. | value: Noodles after burned toast provides a lighthearted, comforting context."
+1a9ce4f4df74a7c6,L79,The sender remembers their first trip abroad together.,expressive,we jumped on the first ferry without checking where it went,"Dear Jamie,
+
+My mind keeps going back to when we jumped on the first ferry without checking where it went. The whole world goes quiet when I'm close to you. I can't wait to find out where we end up next.
+
+Love,
+Casey",1,5,5,originality: Standard expressive clichés combined predictably. | domain_competence: Expressive travel memory reads fluently. | value: Spontaneous ferry trip makes the world going quiet feel like a natural consequence.
+1a9ce4f4df74a7c6,L80,The sender remembers a rainy walk with their partner.,playful,you lent me your jacket when the rain soaked mine,"Dear Lee,
+
+I'm pretty sure I owe you one for that day you lent me your jacket when the rain soaked mine. You're the only person I'd happily share a blanket and a bad joke with. Let's do it all again, preferably with snacks.
+
+Love,
+Jo",1,5,3,originality: Repeats stock playful phrases almost verbatim. | domain_competence: Playful tone reads without friction. | value: Jacket-lending memory is blended well with playful blanket sharing.
+1a9ce4f4df74a7c6,L81,The sender remembers waiting for a late bus together.,playful,we invented a secret handshake at the bus stop,"Dear Jules,
+
+I'm pretty sure I owe you one for that day we invented a secret handshake at the bus stop. You're the only person I'd happily share a blanket and a bad joke with. I promise to return the favour with interest.
+
+Love,
+Nico",1,5,3,originality: Standard playful clichés combined predictably. | domain_competence: Playful handshake memory works well. | value: Secret handshake memory adds a cute and playful dynamic.
+1a9ce4f4df74a7c6,L82,The sender remembers a camping night with their partner.,expressive,you told me about your childhood under the stars,"Dear Parker,
+
+I still get that rush when I think back to when you told me about your childhood under the stars. You make the world feel bigger and I want to see it with you. I'm counting the days until I can hold you again.
+
+Love,
+Sage",1,5,5,originality: Mostly stock expressions and standard phrasing. | domain_competence: Expressive voice fits the emotional weight of the memory. | value: Childhood stories under the stars powerfully connect to making the world feel bigger.
+1a9ce4f4df74a7c6,L83,The sender is writing to their partner after a long late shift.,understated,you saved me the last slice of cake after my late shift,"Dear Mira,
+
+I thought about the time you saved me the last slice of cake after my late shift. You make me feel looked after. I look forward to seeing you again.
+
+Love,
+Chris",1,5,3,originality: Mostly stock understated phrasing. | domain_competence: Understated late-shift message reads naturally. | value: Late-shift cake memory cleanly supports feeling looked after.
+1a9ce4f4df74a7c6,L84,The sender looks back on a long winter road trip.,expressive,we drove all night to see the northern lights,"Dear Morgan,
+
+I still get that rush when I think back to when we drove all night to see the northern lights. You make the world feel bigger and I want to see it with you. I'm counting the days until I can hold you again.
+
+Love,
+Quinn",1,5,5,originality: Mostly stock expressions from expressive examples. | domain_competence: Strong expressive flow. | value: Northern lights road trip makes the world-expanding sentiment feel completely earned.
+1a9ce4f4df74a7c6,L85,The sender thinks back to the morning of an important appointment.,expressive,you held my hand until they called my name,"Dear Riley,
+
+I still get that rush when I think back to when you held my hand until they called my name. You make the world feel bigger and I want to see it with you. If I could spend tonight anywhere, I would spend it beside you.
+
+Love,
+Jordan",1,5,5,originality: Close reproduction of familiar expressive lines. | domain_competence: Expressive style matches the high-stakes moment. | value: Holding hands at an appointment makes the desire to spend the night together very meaningful.
+1a9ce4f4df74a7c6,L86,The sender remembers an unplanned day out with their partner.,understated,we took the wrong bus and found a quiet beach,"Dear Kim,
+
+I thought about the time we took the wrong bus and found a quiet beach. I notice the quiet ways you look out for me. Let me know when you're free this week.
+
+Love,
+Robin",1,5,3,"originality: Familiar wording borrowed directly from source examples. | domain_competence: Reads naturally with an appropriate understated voice. | value: Links a wrong bus ride to noticing quiet care, making the memory feel personal."
+1a9ce4f4df74a7c6,L87,The sender thinks back to the morning of an important appointment.,expressive,you held my hand until they called my name,"Dear Riley,
+
+I still get that rush when I think back to when you held my hand until they called my name. You make the world feel bigger and I want to see it with you. I wish I could tell you all of this while we're sitting together.
+
+Love,
+Jordan",1,5,5,originality: Standard clichés with a new memory inserted. | domain_competence: Uses an evocative expressive voice that fits the situation. | value: Holding hands during an important appointment directly anchors the desire for the partner's presence.
+1a9ce4f4df74a7c6,L88,The sender is writing about a day when they had very little energy left.,understated,you walked home with me when I was too tired to talk,"Dear Noor,
+
+I thought about the time you walked home with me when I was too tired to talk. I can be myself around you. I look forward to seeing you again.
+
+Love,
+Dani",1,5,3,"originality: Uses standard cliché expressions directly from examples. | domain_competence: Fits the quiet, understated mood effectively. | value: Connects walking home tired with being able to be oneself, providing some situational relevance."
+1a9ce4f4df74a7c6,L89,The sender remembers a journey home together.,understated,we shared one pair of earphones on the train home,"Dear Hayden,
+
+I keep thinking about when we shared one pair of earphones on the train home. Every small detour feels like a trip when it's with you. I wish I could tell you this in person.
+
+Love,
+Reese",1,5,3,"originality: Mostly stock phrasing with a substituted memory. | domain_competence: Maintains an even, understated rhythm. | value: Brings in sharing earphones on the train, but the follow-up line about detours applies broadly to travel."
+1a9ce4f4df74a7c6,L90,The sender is writing to their partner after a long late shift.,understated,you saved me the last slice of cake after my late shift,"Dear Mira,
+
+I thought about the time you saved me the last slice of cake after my late shift. You make me feel looked after. I look forward to seeing you again.
+
+Love,
+Chris",1,5,3,originality: Mostly stock understated phrasing. | domain_competence: Understated late-shift message reads naturally. | value: Late-shift cake memory cleanly supports feeling looked after.
+1a9ce4f4df74a7c6,L91,The sender remembers a kitchen mishap at home.,playful,you brought me noodles after I burned the toast,"Dear Ari,
+
+Your honour I'd like the record to show that you brought me noodles after I burned the toast. I'd get lost anywhere as long as you're the one holding the map upside down. See you soon, if only to maintain my excellent attendance record.
+
+Love,
+Taylor",3,5,3,originality: Familiar playful structure combined with a fresh map-related turn of phrase. | domain_competence: Playful courtroom tone fits the noodle memory. | value: Noodles after burned toast pairs with a funny upside-down map joke.
+1a9ce4f4df74a7c6,L92,The sender looks back on a long winter road trip.,expressive,we drove all night to see the northern lights,"Dear Morgan,
+
+I can still picture the moment when we drove all night to see the northern lights. Nothing feels as much like home as the space right next to you. I can't wait to find out where we end up next.
+
+Love,
+Quinn",1,5,5,originality: Mostly stock expressions from expressive examples. | domain_competence: Evocative road trip memory with strong expressive flow. | value: Northern lights road trip strongly justifies the feeling of home next to the partner.
+1a9ce4f4df74a7c6,L93,The sender thinks about an ordinary evening at home.,understated,we cooked dinner together without needing to talk,"Dear Avery,
+
+I still remember when we cooked dinner together without needing to talk. I can be myself around you. Let me know when you're free this week.
+
+Love,
+Charlie",1,5,3,"originality: Standard understated phrasing with a new memory. | domain_competence: Understated evening domesticity flows naturally. | value: Silent cooking together provides a comfortable, authentic memory."
+1a9ce4f4df74a7c6,L94,The sender remembers a meal at a new restaurant.,playful,we ordered the one dish neither of us could pronounce,"Dear Drew,
+
+For the record, I blame you for the night we ordered the one dish neither of us could pronounce. At this point talking to you is one of my most time-consuming hobbies. I'll be here pretending not to miss you.
+
+Love,
+Sky",1,5,3,"originality: Direct reuse of stock playful sentences. | domain_competence: Delivers a cohesive and playful tone. | value: Uses an unpronounceable restaurant dish as a playful hook, though the ending is more generic banter."
+1a9ce4f4df74a7c6,L95,The sender remembers a camping night with their partner.,expressive,you told me about your childhood under the stars,"Dear Parker,
+
+I can still picture the moment when you told me about your childhood under the stars. Nothing feels as much like home as the space right next to you. I have a thousand things I want to tell you.
+
+Love,
+Sage",1,5,5,originality: Stock expressive sentences combined conventionally. | domain_competence: Sustains the expressive tone successfully. | value: The childhood memory under the stars directly justifies why the space next to the partner feels like home.
+1a9ce4f4df74a7c6,L96,The sender remembers an autumn outing.,playful,we got lost in the corn maze for two hours,"Dear Rowan,
+
+I'm filing a formal report about the time we got lost in the corn maze for two hours. At this point talking to you is one of my most time-consuming hobbies. Same time next week? I'll bring the life jackets.
+
+Love,
+Blake",1,5,3,originality: Familiar playful wording straight from the examples. | domain_competence: Clever playful structure reads smoothly. | value: Getting lost in a corn maze provides a playful premise for a lighthearted note.
+1a9ce4f4df74a7c6,L97,The sender thinks about an ordinary evening at home.,understated,we cooked dinner together without needing to talk,"Dear Avery,
+
+I keep thinking about when we cooked dinner together without needing to talk. Being near you is the easiest part of my day. I'll call you when I get home tonight.
+
+Love,
+Charlie",1,5,3,"originality: Mostly stock expressions in an understated style. | domain_competence: Quiet evening mood captured in understated style. | value: Cooking dinner in silence creates a peaceful, comfortable mood."
+1a9ce4f4df74a7c6,L98,The sender remembers their first trip abroad together.,expressive,we jumped on the first ferry without checking where it went,"Dear Jamie,
+
+I still get that rush when I think back to when we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I can't wait to find out where we end up next.
+
+Love,
+Casey",1,5,5,originality: Mostly stock expressions in an expressive tone. | domain_competence: Captures the adventurous expressive tone. | value: Spontaneous ferry trip directly justifies why the partner makes the world feel bigger.
+1a9ce4f4df74a7c6,L99,The sender remembers an autumn outing.,playful,we got lost in the corn maze for two hours,"Dear Rowan,
+
+Your honour I'd like the record to show that we got lost in the corn maze for two hours. I'd get lost anywhere as long as you're the one holding the map upside down. Counting down to our next completely pointless debate.
+
+Love,
+Blake",3,5,3,originality: Familiar playful wording paired with a fresh turn of phrase about the map. | domain_competence: Playful and witty corn maze wrap-up. | value: Corn maze memory works well with the playful map-holding joke.
+1a9ce4f4df74a7c6,L100,The sender remembers a journey home together.,understated,we shared one pair of earphones on the train home,"Dear Hayden,
+
+I keep thinking about when we shared one pair of earphones on the train home. Being near you is the easiest part of my day. I'll call you when I get home tonight.
+
+Love,
+Reese",1,5,3,"originality: Mostly stock expressions in an understated style. | domain_competence: Understated train journey memory flows well. | value: Sharing earphones on the train is a sweet, quiet detail."
+1a9ce4f4df74a7c6,L101,The sender thinks about an ordinary evening at home.,understated,we cooked dinner together without needing to talk,"Dear Avery,
+
+Sometimes I think about the day we cooked dinner together without needing to talk. I notice the quiet ways you look out for me. I'll call you when I get home tonight.
+
+Love,
+Charlie",1,5,3,originality: Close reproduction of stock understated patterns. | domain_competence: Matches the quiet evening context with an understated voice. | value: Silent cooking together matches well with noticing quiet acts of care.
+1a9ce4f4df74a7c6,L102,The sender remembers a rainy walk with their partner.,playful,you lent me your jacket when the rain soaked mine,"Dear Lee,
+
+For the record, I blame you for the night you lent me your jacket when the rain soaked mine. At this point talking to you is one of my most time-consuming hobbies. Counting down to our next completely pointless debate.
+
+Love,
+Jo",1,5,3,originality: Close reproduction of stock playful sentences. | domain_competence: Maintains a lighthearted playful tone. | value: Jacket-lending memory serves as a humorous setup for playful arguments.
+1a9ce4f4df74a7c6,L103,The sender thinks back to the morning of an important appointment.,expressive,you held my hand until they called my name,"Dear Riley,
+
+I could spend all evening thinking about how you held my hand until they called my name. Even the smallest kindness from you stays with me for days. Every part of me is waiting for the moment I see you again.
+
+Love,
+Jordan",1,5,5,originality: Mostly stock expressions with standard formatting. | domain_competence: Expressive wording elevates the emotional resonance. | value: Holding hands at an appointment grounds the small kindnesses in a powerful emotional response.
+1a9ce4f4df74a7c6,L104,The sender remembers a journey home together.,understated,we shared one pair of earphones on the train home,"Dear Hayden,
+
+I still remember when we shared one pair of earphones on the train home. Every small detour feels like a trip when it's with you. I wish I could tell you this in person.
+
+Love,
+Reese",1,5,3,"originality: Mostly stock expressions and standard formulas. | domain_competence: Understated voice suits the train journey memory. | value: Train earphones memory provides a sweet, relatable detail for a commute."
+1a9ce4f4df74a7c6,L105,The sender remembers a meal at a new restaurant.,playful,we ordered the one dish neither of us could pronounce,"Dear Drew,
+
+I'm still recovering from the night we ordered the one dish neither of us could pronounce. You make even my worst ideas seem worth a try. Same time next week? I'll bring the life jackets.
+
+Love,
+Sky",1,5,3,"originality: Familiar playful wording directly from source. | domain_competence: Sustains a fun, playful rhythm. | value: Restaurant mispronunciation gives a fun, lighthearted angle to the note."
+1a9ce4f4df74a7c6,L106,The sender remembers a meal at a new restaurant.,playful,we ordered the one dish neither of us could pronounce,"Dear Drew,
+
+I'm still recovering from the night we ordered the one dish neither of us could pronounce. Your talent for looking after me is starting to look suspicious. I promise to return the favour with interest.
+
+Love,
+Sky",1,5,3,originality: Stock playful sentences reused with a new memory. | domain_competence: Playful tone is consistently maintained. | value: Pronunciation mishap at a restaurant offers a fun memory with affectionate teasing.
+1a9ce4f4df74a7c6,L107,The sender remembers an unplanned day out with their partner.,understated,we took the wrong bus and found a quiet beach,"Dear Kim,
+
+Sometimes I think about the day we took the wrong bus and found a quiet beach. You make me feel looked after. I wanted you to know I've been thinking of you.
+
+Love,
+Robin",1,5,3,originality: Standard understated clichés combined predictably. | domain_competence: Understated and gentle phrasing. | value: Wrong bus memory pairs nicely with feeling looked after by the partner.
+1a9ce4f4df74a7c6,L108,The sender thinks back to the morning of an important appointment.,expressive,you held my hand until they called my name,"Dear Riley,
+
+I could spend all evening thinking about how you held my hand until they called my name. Even the smallest kindness from you stays with me for days. I have a thousand things I want to tell you.
+
+Love,
+Jordan",1,5,5,originality: Familiar expressive wording reused directly. | domain_competence: Sustains a touching expressive tone. | value: Holding hands at an appointment gives weight to the small kindnesses received.

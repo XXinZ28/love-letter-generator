@@ -1,0 +1,475 @@
+{
+  "request_id": "b3b3dcacd46e4966815abc62b2010874dab313c5f9c0591aeb4c9e2f6c4aa846",
+  "ratings": [
+    {
+      "item_id": "J061",
+      "score": 5,
+      "notes": "Flows coherently and maintains a playful tone fitting the corn maze memory."
+    },
+    {
+      "item_id": "J028",
+      "score": 5,
+      "notes": "Maintains a calm, understated tone that fits the train ride memory."
+    },
+    {
+      "item_id": "J047",
+      "score": 5,
+      "notes": "Sustains a natural, understated voice suited to the situation."
+    },
+    {
+      "item_id": "J066",
+      "score": 5,
+      "notes": "Reads smoothly and fits the understated tone regarding the trail walk."
+    },
+    {
+      "item_id": "J075",
+      "score": 5,
+      "notes": "Expressive and emotional tone matches the intensity of the memory."
+    },
+    {
+      "item_id": "J020",
+      "score": 5,
+      "notes": "Playful and witty tone fits the kitchen mishap well."
+    },
+    {
+      "item_id": "J015",
+      "score": 5,
+      "notes": "Engaging, playful voice suits the blanket fort memory."
+    },
+    {
+      "item_id": "J087",
+      "score": 5,
+      "notes": "Understated and sincere voice fits an ordinary evening at home."
+    },
+    {
+      "item_id": "J026",
+      "score": 5,
+      "notes": "Expressive voice captures the longing after a stressful week away."
+    },
+    {
+      "item_id": "J035",
+      "score": 5,
+      "notes": "Fits the understated tone and flows naturally for an unplanned trip."
+    },
+    {
+      "item_id": "J038",
+      "score": 5,
+      "notes": "Expressive voice matches the excitement of a spontaneous ferry trip."
+    },
+    {
+      "item_id": "J094",
+      "score": 5,
+      "notes": "Expressive tone flows well and suits the emotional support memory."
+    },
+    {
+      "item_id": "J058",
+      "score": 5,
+      "notes": "Strong expressive tone fits the winter road trip context."
+    },
+    {
+      "item_id": "J041",
+      "score": 5,
+      "notes": "Playful tone reads naturally and matches the kitchen mishap."
+    },
+    {
+      "item_id": "J064",
+      "score": 5,
+      "notes": "Understated voice suits the low-energy walking home memory."
+    },
+    {
+      "item_id": "J062",
+      "score": 5,
+      "notes": "Maintains an appropriate understated tone for the situation."
+    },
+    {
+      "item_id": "J032",
+      "score": 5,
+      "notes": "Playful and witty voice fits the restaurant misadventure."
+    },
+    {
+      "item_id": "J067",
+      "score": 5,
+      "notes": "Playful tone is sustained successfully."
+    },
+    {
+      "item_id": "J001",
+      "score": 5,
+      "notes": "Understated tone fits the weekend walk memory cleanly."
+    },
+    {
+      "item_id": "J054",
+      "score": 5,
+      "notes": "Expressive tone captures the emotional context effectively."
+    },
+    {
+      "item_id": "J003",
+      "score": 5,
+      "notes": "Fits the quiet, understated appreciation of the late shift memory."
+    },
+    {
+      "item_id": "J022",
+      "score": 5,
+      "notes": "Playful tone flows nicely with the blanket fort memory."
+    },
+    {
+      "item_id": "J046",
+      "score": 5,
+      "notes": "Sustains an understated, gentle tone for a quiet evening."
+    },
+    {
+      "item_id": "J057",
+      "score": 5,
+      "notes": "Understated and tender voice fits the memory well."
+    },
+    {
+      "item_id": "J019",
+      "score": 5,
+      "notes": "Playful and humorous voice fits the restaurant memory."
+    },
+    {
+      "item_id": "J078",
+      "score": 5,
+      "notes": "Playful tone is maintained consistently."
+    },
+    {
+      "item_id": "J049",
+      "score": 5,
+      "notes": "Playful tone reads very naturally."
+    },
+    {
+      "item_id": "J091",
+      "score": 5,
+      "notes": "Maintains the playful tone effectively."
+    },
+    {
+      "item_id": "J068",
+      "score": 5,
+      "notes": "Expressive voice fits the travel memory nicely."
+    },
+    {
+      "item_id": "J053",
+      "score": 5,
+      "notes": "Playful voice suits the situation well."
+    },
+    {
+      "item_id": "J016",
+      "score": 5,
+      "notes": "Playful tone fits the rain jacket memory smoothly."
+    },
+    {
+      "item_id": "J080",
+      "score": 5,
+      "notes": "Understated tone matches the quiet domestic evening."
+    },
+    {
+      "item_id": "J089",
+      "score": 5,
+      "notes": "Expressive tone captures the emotional depth of the memory."
+    },
+    {
+      "item_id": "J073",
+      "score": 5,
+      "notes": "Expressive voice flows very naturally."
+    },
+    {
+      "item_id": "J076",
+      "score": 5,
+      "notes": "Understated tone fits the tired walk memory."
+    },
+    {
+      "item_id": "J005",
+      "score": 5,
+      "notes": "Playful tone is sustained effectively."
+    },
+    {
+      "item_id": "J043",
+      "score": 5,
+      "notes": "Expressive voice matches the travel adventure context."
+    },
+    {
+      "item_id": "J012",
+      "score": 5,
+      "notes": "Understated and fitting tone for the trail walk."
+    },
+    {
+      "item_id": "J006",
+      "score": 5,
+      "notes": "Expressive and poetic tone fits the stargazing memory."
+    },
+    {
+      "item_id": "J079",
+      "score": 5,
+      "notes": "Expressive tone flows well with the road trip memory."
+    },
+    {
+      "item_id": "J063",
+      "score": 5,
+      "notes": "Sustains the requested understated tone nicely."
+    },
+    {
+      "item_id": "J027",
+      "score": 5,
+      "notes": "Expressive voice fits the spontaneous ferry trip."
+    },
+    {
+      "item_id": "J018",
+      "score": 5,
+      "notes": "Expressive tone captures long-distance longing well."
+    },
+    {
+      "item_id": "J007",
+      "score": 5,
+      "notes": "Understated tone suits the train ride memory."
+    },
+    {
+      "item_id": "J034",
+      "score": 5,
+      "notes": "Expressive voice matches the phone call memory."
+    },
+    {
+      "item_id": "J017",
+      "score": 5,
+      "notes": "Understated tone is consistent and fitting."
+    },
+    {
+      "item_id": "J031",
+      "score": 5,
+      "notes": "Matches the understated tone for the tired walk memory."
+    },
+    {
+      "item_id": "J072",
+      "score": 5,
+      "notes": "Expressive tone fits the winter road trip nicely."
+    },
+    {
+      "item_id": "J004",
+      "score": 5,
+      "notes": "Sustains a warm, expressive voice."
+    },
+    {
+      "item_id": "J085",
+      "score": 5,
+      "notes": "Playful tone is maintained consistently."
+    },
+    {
+      "item_id": "J013",
+      "score": 5,
+      "notes": "Playful voice fits the bus stop handshake memory."
+    },
+    {
+      "item_id": "J050",
+      "score": 5,
+      "notes": "Understated tone fits the late shift cake memory."
+    },
+    {
+      "item_id": "J008",
+      "score": 5,
+      "notes": "Expressive voice flows smoothly."
+    },
+    {
+      "item_id": "J040",
+      "score": 5,
+      "notes": "Expressive tone matches the emotional appointment memory."
+    },
+    {
+      "item_id": "J069",
+      "score": 5,
+      "notes": "Playful tone suits the jacket-lending memory."
+    },
+    {
+      "item_id": "J093",
+      "score": 5,
+      "notes": "Understated tone matches the unexpected bus trip."
+    },
+    {
+      "item_id": "J048",
+      "score": 5,
+      "notes": "Sustains a playful and witty voice."
+    },
+    {
+      "item_id": "J090",
+      "score": 5,
+      "notes": "Understated voice fits the train ride memory."
+    },
+    {
+      "item_id": "J070",
+      "score": 5,
+      "notes": "Expressive tone matches the stargazing memory."
+    },
+    {
+      "item_id": "J071",
+      "score": 5,
+      "notes": "Understated tone flows well with the late shift memory."
+    },
+    {
+      "item_id": "J056",
+      "score": 5,
+      "notes": "Consistent understated voice."
+    },
+    {
+      "item_id": "J092",
+      "score": 5,
+      "notes": "Playful tone matches the restaurant memory."
+    },
+    {
+      "item_id": "J025",
+      "score": 5,
+      "notes": "Expressive voice fits the stressful week context."
+    },
+    {
+      "item_id": "J059",
+      "score": 5,
+      "notes": "Expressive tone matches the long-distance memory."
+    },
+    {
+      "item_id": "J051",
+      "score": 5,
+      "notes": "Playful tone fits the rain jacket context."
+    },
+    {
+      "item_id": "J029",
+      "score": 5,
+      "notes": "Understated tone flows smoothly."
+    },
+    {
+      "item_id": "J083",
+      "score": 5,
+      "notes": "Maintains a consistent playful tone."
+    },
+    {
+      "item_id": "J082",
+      "score": 5,
+      "notes": "Expressive voice fits the stargazing memory."
+    },
+    {
+      "item_id": "J021",
+      "score": 5,
+      "notes": "Expressive tone matches the appointment memory."
+    },
+    {
+      "item_id": "J030",
+      "score": 5,
+      "notes": "Playful voice fits the bus stop memory."
+    },
+    {
+      "item_id": "J065",
+      "score": 5,
+      "notes": "Expressive tone fits the travel memory."
+    },
+    {
+      "item_id": "J055",
+      "score": 5,
+      "notes": "Expressive voice flows well."
+    },
+    {
+      "item_id": "J074",
+      "score": 5,
+      "notes": "Understated tone fits the bus trip memory."
+    },
+    {
+      "item_id": "J033",
+      "score": 5,
+      "notes": "Understated tone matches the tired walk memory."
+    },
+    {
+      "item_id": "J009",
+      "score": 5,
+      "notes": "Expressive voice fits the long-distance phone call context."
+    },
+    {
+      "item_id": "J039",
+      "score": 5,
+      "notes": "Expressive tone matches the camping memory."
+    },
+    {
+      "item_id": "J044",
+      "score": 5,
+      "notes": "Understated tone flows naturally."
+    },
+    {
+      "item_id": "J010",
+      "score": 5,
+      "notes": "Expressive voice fits the phone call memory."
+    },
+    {
+      "item_id": "J037",
+      "score": 5,
+      "notes": "Playful tone matches the blanket fort memory."
+    },
+    {
+      "item_id": "J036",
+      "score": 5,
+      "notes": "Playful voice fits the bus stop memory."
+    },
+    {
+      "item_id": "J023",
+      "score": 5,
+      "notes": "Expressive tone flows smoothly."
+    },
+    {
+      "item_id": "J077",
+      "score": 5,
+      "notes": "Understated tone fits the train ride memory."
+    },
+    {
+      "item_id": "J045",
+      "score": 5,
+      "notes": "Understated voice matches the domestic evening."
+    },
+    {
+      "item_id": "J086",
+      "score": 5,
+      "notes": "Understated tone flows consistently."
+    },
+    {
+      "item_id": "J088",
+      "score": 5,
+      "notes": "Playful tone fits the jacket-lending memory."
+    },
+    {
+      "item_id": "J024",
+      "score": 5,
+      "notes": "Playful voice flows naturally."
+    },
+    {
+      "item_id": "J081",
+      "score": 5,
+      "notes": "Playful tone matches the restaurant memory."
+    },
+    {
+      "item_id": "J052",
+      "score": 5,
+      "notes": "Playful voice fits the jacket memory."
+    },
+    {
+      "item_id": "J042",
+      "score": 5,
+      "notes": "Expressive tone matches the road trip context."
+    },
+    {
+      "item_id": "J084",
+      "score": 5,
+      "notes": "Understated voice fits the quiet evening."
+    },
+    {
+      "item_id": "J002",
+      "score": 5,
+      "notes": "Expressive tone flows very well."
+    },
+    {
+      "item_id": "J011",
+      "score": 5,
+      "notes": "Playful tone matches the corn maze memory."
+    },
+    {
+      "item_id": "J060",
+      "score": 5,
+      "notes": "Understated voice fits the unexpected bus trip."
+    },
+    {
+      "item_id": "J014",
+      "score": 5,
+      "notes": "Playful tone flows consistently with the bus stop memory."
+    }
+  ]
+}

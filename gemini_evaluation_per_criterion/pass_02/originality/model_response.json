@@ -1,0 +1,475 @@
+{
+  "request_id": "b3b3dcacd46e4966815abc62b2010874dab313c5f9c0591aeb4c9e2f6c4aa846",
+  "ratings": [
+    {
+      "item_id": "J061",
+      "score": 1,
+      "notes": "Uses stock phrasing from source examples with a mixed memory."
+    },
+    {
+      "item_id": "J028",
+      "score": 1,
+      "notes": "Direct reproduction of source examples with a swapped memory."
+    },
+    {
+      "item_id": "J047",
+      "score": 1,
+      "notes": "Direct reproduction of source examples with standard phrasing."
+    },
+    {
+      "item_id": "J066",
+      "score": 1,
+      "notes": "Familiar template filled with a new memory."
+    },
+    {
+      "item_id": "J075",
+      "score": 1,
+      "notes": "Combines stock expressive lines without fresh variation."
+    },
+    {
+      "item_id": "J020",
+      "score": 1,
+      "notes": "Nearly identical to source example templates."
+    },
+    {
+      "item_id": "J015",
+      "score": 1,
+      "notes": "Direct reuse of source phrasing with a substituted memory."
+    },
+    {
+      "item_id": "J087",
+      "score": 1,
+      "notes": "Uses standard formula from source examples."
+    },
+    {
+      "item_id": "J026",
+      "score": 1,
+      "notes": "Familiar combination of stock phrases."
+    },
+    {
+      "item_id": "J035",
+      "score": 1,
+      "notes": "Standard understated template applied to a new memory."
+    },
+    {
+      "item_id": "J038",
+      "score": 1,
+      "notes": "Stock expressive lines combined conventionally."
+    },
+    {
+      "item_id": "J094",
+      "score": 1,
+      "notes": "Close reproduction of source example structures."
+    },
+    {
+      "item_id": "J058",
+      "score": 1,
+      "notes": "Standard expressive clichés reused directly."
+    },
+    {
+      "item_id": "J041",
+      "score": 1,
+      "notes": "Familiar wording borrowed straight from the source examples."
+    },
+    {
+      "item_id": "J064",
+      "score": 1,
+      "notes": "Mostly stock expressions applied to a new memory."
+    },
+    {
+      "item_id": "J062",
+      "score": 1,
+      "notes": "Direct reproduction of standard source phrasing."
+    },
+    {
+      "item_id": "J032",
+      "score": 1,
+      "notes": "Familiar template with a substituted event."
+    },
+    {
+      "item_id": "J067",
+      "score": 1,
+      "notes": "Reuses standard playful formulas."
+    },
+    {
+      "item_id": "J001",
+      "score": 1,
+      "notes": "Stock phrasing throughout."
+    },
+    {
+      "item_id": "J054",
+      "score": 1,
+      "notes": "Close reproduction of source example combinations."
+    },
+    {
+      "item_id": "J003",
+      "score": 1,
+      "notes": "Standard understated lines with a new memory."
+    },
+    {
+      "item_id": "J022",
+      "score": 1,
+      "notes": "Familiar playful wording combined conventionally."
+    },
+    {
+      "item_id": "J046",
+      "score": 1,
+      "notes": "Uses stock expressions from the source examples."
+    },
+    {
+      "item_id": "J057",
+      "score": 1,
+      "notes": "Direct copy of standard template structures."
+    },
+    {
+      "item_id": "J019",
+      "score": 1,
+      "notes": "Familiar turn of phrase straight from the source examples."
+    },
+    {
+      "item_id": "J078",
+      "score": 1,
+      "notes": "Stock playful combination."
+    },
+    {
+      "item_id": "J049",
+      "score": 1,
+      "notes": "Reuses existing example wording with a new event."
+    },
+    {
+      "item_id": "J091",
+      "score": 1,
+      "notes": "Standard playful phrasing."
+    },
+    {
+      "item_id": "J068",
+      "score": 1,
+      "notes": "Close reproduction of source example combinations."
+    },
+    {
+      "item_id": "J053",
+      "score": 1,
+      "notes": "Familiar wording reused directly."
+    },
+    {
+      "item_id": "J016",
+      "score": 1,
+      "notes": "Stock playful template."
+    },
+    {
+      "item_id": "J080",
+      "score": 1,
+      "notes": "Standard understated expressions."
+    },
+    {
+      "item_id": "J089",
+      "score": 1,
+      "notes": "Familiar expressive wording."
+    },
+    {
+      "item_id": "J073",
+      "score": 1,
+      "notes": "Reuses stock expressive phrases."
+    },
+    {
+      "item_id": "J076",
+      "score": 1,
+      "notes": "Mostly stock expressions."
+    },
+    {
+      "item_id": "J005",
+      "score": 1,
+      "notes": "Standard playful formula."
+    },
+    {
+      "item_id": "J043",
+      "score": 1,
+      "notes": "Close reproduction of source example structures."
+    },
+    {
+      "item_id": "J012",
+      "score": 1,
+      "notes": "Familiar wording applied to a new memory."
+    },
+    {
+      "item_id": "J006",
+      "score": 1,
+      "notes": "Stock expressive lines."
+    },
+    {
+      "item_id": "J079",
+      "score": 1,
+      "notes": "Standard expressive combinations."
+    },
+    {
+      "item_id": "J063",
+      "score": 1,
+      "notes": "Reuses source template directly."
+    },
+    {
+      "item_id": "J027",
+      "score": 1,
+      "notes": "Familiar expressive phrasing."
+    },
+    {
+      "item_id": "J018",
+      "score": 1,
+      "notes": "Stock expressive expressions."
+    },
+    {
+      "item_id": "J007",
+      "score": 1,
+      "notes": "Standard understated lines."
+    },
+    {
+      "item_id": "J034",
+      "score": 1,
+      "notes": "Close reproduction of source examples."
+    },
+    {
+      "item_id": "J017",
+      "score": 1,
+      "notes": "Familiar template with substituted memory."
+    },
+    {
+      "item_id": "J031",
+      "score": 1,
+      "notes": "Mostly stock expressions."
+    },
+    {
+      "item_id": "J072",
+      "score": 1,
+      "notes": "Standard expressive wording."
+    },
+    {
+      "item_id": "J004",
+      "score": 1,
+      "notes": "Reuses familiar source combinations."
+    },
+    {
+      "item_id": "J085",
+      "score": 1,
+      "notes": "Stock playful phrasing."
+    },
+    {
+      "item_id": "J013",
+      "score": 1,
+      "notes": "Familiar playful template."
+    },
+    {
+      "item_id": "J050",
+      "score": 1,
+      "notes": "Standard understated expressions."
+    },
+    {
+      "item_id": "J008",
+      "score": 1,
+      "notes": "Close reproduction of source examples."
+    },
+    {
+      "item_id": "J040",
+      "score": 1,
+      "notes": "Stock expressive wording."
+    },
+    {
+      "item_id": "J069",
+      "score": 1,
+      "notes": "Familiar playful combination."
+    },
+    {
+      "item_id": "J093",
+      "score": 1,
+      "notes": "Standard understated template."
+    },
+    {
+      "item_id": "J048",
+      "score": 1,
+      "notes": "Reuses stock playful phrasing."
+    },
+    {
+      "item_id": "J090",
+      "score": 1,
+      "notes": "Familiar wording throughout."
+    },
+    {
+      "item_id": "J070",
+      "score": 1,
+      "notes": "Standard expressive lines."
+    },
+    {
+      "item_id": "J071",
+      "score": 1,
+      "notes": "Mostly stock expressions."
+    },
+    {
+      "item_id": "J056",
+      "score": 1,
+      "notes": "Direct reproduction of source examples."
+    },
+    {
+      "item_id": "J092",
+      "score": 1,
+      "notes": "Familiar playful combination."
+    },
+    {
+      "item_id": "J025",
+      "score": 1,
+      "notes": "Standard expressive phrasing."
+    },
+    {
+      "item_id": "J059",
+      "score": 1,
+      "notes": "Stock expressive template."
+    },
+    {
+      "item_id": "J051",
+      "score": 1,
+      "notes": "Close reproduction of source examples."
+    },
+    {
+      "item_id": "J029",
+      "score": 1,
+      "notes": "Familiar understated lines."
+    },
+    {
+      "item_id": "J083",
+      "score": 1,
+      "notes": "Standard playful formula."
+    },
+    {
+      "item_id": "J082",
+      "score": 1,
+      "notes": "Stock expressive wording."
+    },
+    {
+      "item_id": "J021",
+      "score": 1,
+      "notes": "Familiar expressive combination."
+    },
+    {
+      "item_id": "J030",
+      "score": 1,
+      "notes": "Reuses source playful phrasing."
+    },
+    {
+      "item_id": "J065",
+      "score": 1,
+      "notes": "Standard expressive template."
+    },
+    {
+      "item_id": "J055",
+      "score": 1,
+      "notes": "Close reproduction of source examples."
+    },
+    {
+      "item_id": "J074",
+      "score": 1,
+      "notes": "Familiar understated wording."
+    },
+    {
+      "item_id": "J033",
+      "score": 1,
+      "notes": "Mostly stock expressions."
+    },
+    {
+      "item_id": "J009",
+      "score": 1,
+      "notes": "Stock expressive lines."
+    },
+    {
+      "item_id": "J039",
+      "score": 1,
+      "notes": "Standard expressive formula."
+    },
+    {
+      "item_id": "J044",
+      "score": 1,
+      "notes": "Familiar understated template."
+    },
+    {
+      "item_id": "J010",
+      "score": 1,
+      "notes": "Reuses source expressive phrasing."
+    },
+    {
+      "item_id": "J037",
+      "score": 1,
+      "notes": "Standard playful combination."
+    },
+    {
+      "item_id": "J036",
+      "score": 1,
+      "notes": "Stock playful wording."
+    },
+    {
+      "item_id": "J023",
+      "score": 1,
+      "notes": "Familiar expressive lines."
+    },
+    {
+      "item_id": "J077",
+      "score": 1,
+      "notes": "Standard understated template."
+    },
+    {
+      "item_id": "J045",
+      "score": 1,
+      "notes": "Mostly stock expressions."
+    },
+    {
+      "item_id": "J086",
+      "score": 1,
+      "notes": "Close reproduction of source examples."
+    },
+    {
+      "item_id": "J088",
+      "score": 1,
+      "notes": "Familiar playful wording."
+    },
+    {
+      "item_id": "J024",
+      "score": 1,
+      "notes": "Standard playful formula."
+    },
+    {
+      "item_id": "J081",
+      "score": 1,
+      "notes": "Reuses source playful phrasing."
+    },
+    {
+      "item_id": "J052",
+      "score": 1,
+      "notes": "Stock playful template."
+    },
+    {
+      "item_id": "J042",
+      "score": 1,
+      "notes": "Familiar expressive combination."
+    },
+    {
+      "item_id": "J084",
+      "score": 1,
+      "notes": "Standard understated expressions."
+    },
+    {
+      "item_id": "J002",
+      "score": 1,
+      "notes": "Close reproduction of source examples."
+    },
+    {
+      "item_id": "J011",
+      "score": 1,
+      "notes": "Stock playful lines."
+    },
+    {
+      "item_id": "J060",
+      "score": 1,
+      "notes": "Familiar understated wording."
+    },
+    {
+      "item_id": "J014",
+      "score": 1,
+      "notes": "Standard playful template."
+    }
+  ]
+}

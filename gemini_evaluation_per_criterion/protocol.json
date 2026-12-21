@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "prepared_at_utc": "2026-12-18T21:44:13.491232+00:00",
+  "provider": "Google Gemini API",
+  "requested_model": "gemini-3.5-flash-lite",
+  "passes": 3,
+  "canonical_request_id": "38e5c6d7f1e6a8fdd36d3a10a96c3b981917d58d21142c9b9e02489880a72de5",
+  "rubric_sha256": {
+    "originality": "c2660158ca7df9c2aedbf8d487cae224c51cd532c10e751a20c6e5544f1022d1",
+    "domain_competence": "76e4bd5f1d3b77649baa1d6f012e46a2952d448474946a4a23c3f5cba60ef902",
+    "value": "8dcb5a5d595eec0dc08f055d8ca890ef671b07003fdb227af73b3be5ced5bf5c"
+  },
+  "generation_config_without_seed": {
+    "candidateCount": 1,
+    "maxOutputTokens": 32768,
+    "temperature": 0.0,
+    "responseMimeType": "application/json",
+    "responseJsonSchema": {
+      "type": "object",
+      "required": [
+        "request_id",
+        "ratings"
+      ],
+      "properties": {
+        "request_id": {
+          "type": "string"
+        },
+        "ratings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "item_id",
+              "originality",
+              "domain_competence",
+              "value",
+              "notes"
+            ],
+            "properties": {
+              "item_id": {
+                "type": "string"
+              },
+              "originality": {
+                "type": "integer"
+              },
+              "domain_competence": {
+                "type": "integer"
+              },
+              "value": {
+                "type": "integer"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "per_criterion": true,
+  "design": "Three fresh single-turn requests to one model. Only the item order and the decoding seed change between passes. All three passes are kept.",
+  "scenarios": 18,
+  "letter_records_per_pass": 108,
+  "unique_items_per_pass": 94,
+  "runs": [
+    {
+      "directory": "pass_01/originality",
+      "pass": "pass_01",
+      "criterion": "originality",
+      "order_seed": 2026,
+      "decoding_seed": 2026,
+      "request_id": "50f48bd3ddf0d4cc643369047335590cad6ccabadde0a5aea6f411062a0a8656",
+      "api_request_sha256": "614ecd79fd1e863d12e7925a1adbf506213337249d6c79b80256ca25d2b7ffd5"
+    },
+    {
+      "directory": "pass_01/domain_competence",
+      "pass": "pass_01",
+      "criterion": "domain_competence",
+      "order_seed": 2026,
+      "decoding_seed": 2026,
+      "request_id": "50f48bd3ddf0d4cc643369047335590cad6ccabadde0a5aea6f411062a0a8656",
+      "api_request_sha256": "82d246b9076e5dc6cddea0dadf79218f73b4b9f30f6570e02fe5fc768006b09a"
+    },
+    {
+      "directory": "pass_01/value",
+      "pass": "pass_01",
+      "criterion": "value",
+      "order_seed": 2026,
+      "decoding_seed": 2026,
+      "request_id": "50f48bd3ddf0d4cc643369047335590cad6ccabadde0a5aea6f411062a0a8656",
+      "api_request_sha256": "e446edf6d53d6976166f9d9894a7eceef9ad5218cd4e81060e4d821742a14848"
+    },
+    {
+      "directory": "pass_02/originality",
+      "pass": "pass_02",
+      "criterion": "originality",
+      "order_seed": 2027,
+      "decoding_seed": 2027,
+      "request_id": "b3b3dcacd46e4966815abc62b2010874dab313c5f9c0591aeb4c9e2f6c4aa846",
+      "api_request_sha256": "aa62955a4cf36afac5149aa60b00470da51d5540fa5233fe53e477776128b068"
+    },
+    {
+      "directory": "pass_02/domain_competence",
+      "pass": "pass_02",
+      "criterion": "domain_competence",
+      "order_seed": 2027,
+      "decoding_seed": 2027,
+      "request_id": "b3b3dcacd46e4966815abc62b2010874dab313c5f9c0591aeb4c9e2f6c4aa846",
+      "api_request_sha256": "4f13c30be64c254ab01387378cec8df6f9dd6c738448b1551c8d880b542450ab"
+    },
+    {
+      "directory": "pass_02/value",
+      "pass": "pass_02",
+      "criterion": "value",
+      "order_seed": 2027,
+      "decoding_seed": 2027,
+      "request_id": "b3b3dcacd46e4966815abc62b2010874dab313c5f9c0591aeb4c9e2f6c4aa846",
+      "api_request_sha256": "670d785fb07cbb34dbc79d641f2c132b53e892a0f737ca86bc9e608d788ade1d"
+    },
+    {
+      "directory": "pass_03/originality",
+      "pass": "pass_03",
+      "criterion": "originality",
+      "order_seed": 2028,
+      "decoding_seed": 2028,
+      "request_id": "512995792f63be4844f41425eb64d7337518073ca3b2b1f585fbc1c0f1c7053d",
+      "api_request_sha256": "1285e1ac62faa75e07161f24cb273b2488b77187a5e0db06101fb46efe71ea66"
+    },
+    {
+      "directory": "pass_03/domain_competence",
+      "pass": "pass_03",
+      "criterion": "domain_competence",
+      "order_seed": 2028,
+      "decoding_seed": 2028,
+      "request_id": "512995792f63be4844f41425eb64d7337518073ca3b2b1f585fbc1c0f1c7053d",
+      "api_request_sha256": "c73ac140dd35bcb3af4273a45ba5f7f88911cc8b4c6a90050a8ca505734f4554"
+    },
+    {
+      "directory": "pass_03/value",
+      "pass": "pass_03",
+      "criterion": "value",
+      "order_seed": 2028,
+      "decoding_seed": 2028,
+      "request_id": "512995792f63be4844f41425eb64d7337518073ca3b2b1f585fbc1c0f1c7053d",
+      "api_request_sha256": "10bdf02733d5788f54ba1e707d1f251ee48874343df43c0af4c1277ebc1208f2"
+    }
+  ]
+}

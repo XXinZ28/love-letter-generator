@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-12-18T20:53:10.973997+00:00",
+  "requested_model": "gemini-3.5-flash-lite",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-18T20:53:10.974308+00:00",
+      "http_status": 503,
+      "finished_at_utc": "2026-12-18T20:53:43.064082+00:00"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-18T20:53:43.064114+00:00",
+      "http_status": 503,
+      "finished_at_utc": "2026-12-18T20:54:46.604211+00:00"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-18T20:54:46.604247+00:00",
+      "http_status": 503,
+      "finished_at_utc": "2026-12-18T20:56:48.714957+00:00"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-18T20:56:48.714990+00:00",
+      "http_status": 503,
+      "finished_at_utc": "2026-12-18T21:00:50.260234+00:00"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-18T21:00:50.260267+00:00",
+      "http_status": 200,
+      "finished_at_utc": "2026-12-18T21:01:07.808811+00:00"
+    }
+  ],
+  "returned_model_version": "gemini-3.5-flash-lite",
+  "usage_metadata": {
+    "promptTokenCount": 11694,
+    "candidatesTokenCount": 6155,
+    "totalTokenCount": 17849,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 11694
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "finished_at_utc": "2026-12-18T21:01:07.821515+00:00"
+}

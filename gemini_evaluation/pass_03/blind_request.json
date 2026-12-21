@@ -1,0 +1,664 @@
+{
+  "request_id": "512995792f63be4844f41425eb64d7337518073ca3b2b1f585fbc1c0f1c7053d",
+  "source_examples": "Example 1 (understated)\nI still remember when we took the long way home. I like discovering new places with you. I look forward to seeing you again.\n\nExample 2 (understated)\nI thought about the time you left a cup of tea on my desk. You make me feel looked after. I wanted you to know I've been thinking of you.\n\nExample 3 (understated)\nI keep thinking about when you warmed up my dinner. I notice the quiet ways you look out for me. I hope we get a little time to ourselves soon.\n\nExample 4 (understated)\nDo you remember when we sat on the floor talking for hours? I can be myself around you. I wish I could tell you this in person.\n\nExample 5 (expressive)\nI can still picture the moment when you waited for me in the rain. Even the smallest kindness from you stays with me for days. I'm counting the days until I can hold you again.\n\nExample 6 (expressive)\nI could spend all evening thinking about how we danced in the kitchen. The whole world goes quiet when I'm close to you. I wish I could tell you all of this while we're sitting together.\n\nExample 7 (expressive)\nMy mind keeps going back to when you sat with me until I fell asleep. There is something about the way you care for me that I carry into every day. If I could spend tonight anywhere, I would spend it beside you.\n\nExample 8 (expressive)\nI still get that rush when I think back to when we climbed to the top of the hill before sunrise. You make the world feel bigger and I want to see it with you. I have a thousand things I want to tell you.\n\nExample 9 (playful)\nYour honour I'd like the record to show that we burned our pancakes. You make even my worst ideas seem worth a try. Let's do it all again, preferably with snacks.\n\nExample 10 (playful)\nI'm filing a formal report about the time you put an extra blanket on my side of the bed. Your talent for looking after me is starting to look suspicious. I'll be here pretending not to miss you.\n\nExample 11 (playful)\nI'm pretty sure I owe you one for that day you carried both our bags when my arm hurt. I've probably used up my annual allowance of being spoiled. I promise to return the favour with interest.\n\nExample 12 (playful)\nFor the record, I blame you for the night we accidentally stayed up until two talking. At this point talking to you is one of my most time-consuming hobbies. See you soon, if only to maintain my excellent attendance record.\n\nExample 13 (understated)\nSometimes I think about the day we got off the train one stop early. Every small detour feels like a trip when it's with you. I'll call you when I get home tonight.\n\nExample 14 (understated)\nI was reminded of the evening we read on the sofa without saying a word. Being near you is the easiest part of my day. Let me know when you're free this week.\n\nExample 15 (expressive)\nMy heart still races when I remember how we followed the music into that tiny bar by the harbour. With you, every unknown street feels like the start of a story. I can't wait to find out where we end up next.\n\nExample 16 (expressive)\nI keep reliving the moment you rested your head on my shoulder on the long bus ride. Nothing feels as much like home as the space right next to you. Every part of me is waiting for the moment I see you again.\n\nExample 17 (playful)\nLet it be known that we tried to kayak and ended up going in circles. I'd get lost anywhere as long as you're the one holding the map upside down. Same time next week? I'll bring the life jackets.\n\nExample 18 (playful)\nI'm still recovering from the night we argued for an hour about the best biscuit. You're the only person I'd happily share a blanket and a bad joke with. Counting down to our next completely pointless debate.\n",
+  "items": [
+    {
+      "item_id": "J003",
+      "context": "The sender is writing to their partner after a long late shift.",
+      "tone": "understated",
+      "memory": "you saved me the last slice of cake after my late shift",
+      "letter": "Dear Mira,\n\nSometimes I think about the day you saved me the last slice of cake after my late shift. I like discovering new places with you. I hope we get a little time to ourselves soon.\n\nLove,\nChris"
+    },
+    {
+      "item_id": "J063",
+      "context": "The sender thinks back to a weekend walk in the hills.",
+      "tone": "understated",
+      "memory": "we kept walking past the last marked trail",
+      "letter": "Dear Ellis,\n\nI still remember when we kept walking past the last marked trail. I like discovering new places with you. I wish I could tell you this in person.\n\nLove,\nMax"
+    },
+    {
+      "item_id": "J076",
+      "context": "The sender is writing about a day when they had very little energy left.",
+      "tone": "understated",
+      "memory": "you walked home with me when I was too tired to talk",
+      "letter": "Dear Noor,\n\nI thought about the time you walked home with me when I was too tired to talk. I can be myself around you. I look forward to seeing you again.\n\nLove,\nDani"
+    },
+    {
+      "item_id": "J077",
+      "context": "The sender remembers a journey home together.",
+      "tone": "understated",
+      "memory": "we shared one pair of earphones on the train home",
+      "letter": "Dear Hayden,\n\nI keep thinking about when we shared one pair of earphones on the train home. Every small detour feels like a trip when it's with you. I wish I could tell you this in person.\n\nLove,\nReese"
+    },
+    {
+      "item_id": "J081",
+      "context": "The sender remembers a meal at a new restaurant.",
+      "tone": "playful",
+      "memory": "we ordered the one dish neither of us could pronounce",
+      "letter": "Dear Drew,\n\nFor the record, I blame you for the night we ordered the one dish neither of us could pronounce. At this point talking to you is one of my most time-consuming hobbies. I'll be here pretending not to miss you.\n\nLove,\nSky"
+    },
+    {
+      "item_id": "J074",
+      "context": "The sender remembers an unplanned day out with their partner.",
+      "tone": "understated",
+      "memory": "we took the wrong bus and found a quiet beach",
+      "letter": "Dear Kim,\n\nI thought about the time we took the wrong bus and found a quiet beach. I notice the quiet ways you look out for me. Let me know when you're free this week.\n\nLove,\nRobin"
+    },
+    {
+      "item_id": "J082",
+      "context": "The sender remembers a camping night with their partner.",
+      "tone": "expressive",
+      "memory": "you told me about your childhood under the stars",
+      "letter": "Dear Parker,\n\nI can still picture the moment when you told me about your childhood under the stars. Nothing feels as much like home as the space right next to you. I have a thousand things I want to tell you.\n\nLove,\nSage"
+    },
+    {
+      "item_id": "J075",
+      "context": "The sender thinks back to the morning of an important appointment.",
+      "tone": "expressive",
+      "memory": "you held my hand until they called my name",
+      "letter": "Dear Riley,\n\nI still get that rush when I think back to when you held my hand until they called my name. You make the world feel bigger and I want to see it with you. I wish I could tell you all of this while we're sitting together.\n\nLove,\nJordan"
+    },
+    {
+      "item_id": "J057",
+      "context": "The sender remembers an unplanned day out with their partner.",
+      "tone": "understated",
+      "memory": "we took the wrong bus and found a quiet beach",
+      "letter": "Dear Kim,\n\nI still remember when we took the wrong bus and found a quiet beach. Every small detour feels like a trip when it's with you. I wanted you to know I've been thinking of you.\n\nLove,\nRobin"
+    },
+    {
+      "item_id": "J064",
+      "context": "The sender is writing about a day when they had very little energy left.",
+      "tone": "understated",
+      "memory": "you walked home with me when I was too tired to talk",
+      "letter": "Dear Noor,\n\nDo you remember when you walked home with me when I was too tired to talk? I notice the quiet ways you look out for me. I look forward to seeing you again.\n\nLove,\nDani"
+    },
+    {
+      "item_id": "J010",
+      "context": "The sender remembers a time when they lived in different cities.",
+      "tone": "expressive",
+      "memory": "we stayed on the phone until we both fell asleep",
+      "letter": "Dear Emery,\n\nI can still picture the moment when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. If I could spend tonight anywhere, I would spend it beside you.\n\nLove,\nFinley"
+    },
+    {
+      "item_id": "J045",
+      "context": "The sender thinks about an ordinary evening at home.",
+      "tone": "understated",
+      "memory": "we cooked dinner together without needing to talk",
+      "letter": "Dear Avery,\n\nDo you remember when we cooked dinner together without needing to talk? I like discovering new places with you. Let me know when you're free this week.\n\nLove,\nCharlie"
+    },
+    {
+      "item_id": "J014",
+      "context": "The sender remembers waiting for a late bus together.",
+      "tone": "playful",
+      "memory": "we invented a secret handshake at the bus stop",
+      "letter": "Dear Jules,\n\nLet it be known that we invented a secret handshake at the bus stop. At this point talking to you is one of my most time-consuming hobbies. Let's do it all again, preferably with snacks.\n\nLove,\nNico"
+    },
+    {
+      "item_id": "J028",
+      "context": "The sender remembers a journey home together.",
+      "tone": "understated",
+      "memory": "we shared one pair of earphones on the train home",
+      "letter": "Dear Hayden,\n\nSometimes I think about the day we shared one pair of earphones on the train home. I notice the quiet ways you look out for me. I'll call you when I get home tonight.\n\nLove,\nReese"
+    },
+    {
+      "item_id": "J020",
+      "context": "The sender remembers a kitchen mishap at home.",
+      "tone": "playful",
+      "memory": "you brought me noodles after I burned the toast",
+      "letter": "Dear Ari,\n\nFor the record, I blame you for the night you brought me noodles after I burned the toast. I've probably used up my annual allowance of being spoiled. Same time next week? I'll bring the life jackets.\n\nLove,\nTaylor"
+    },
+    {
+      "item_id": "J058",
+      "context": "The sender looks back on a long winter road trip.",
+      "tone": "expressive",
+      "memory": "we drove all night to see the northern lights",
+      "letter": "Dear Morgan,\n\nI still get that rush when I think back to when we drove all night to see the northern lights. Nothing feels as much like home as the space right next to you. I have a thousand things I want to tell you.\n\nLove,\nQuinn"
+    },
+    {
+      "item_id": "J070",
+      "context": "The sender remembers a camping night with their partner.",
+      "tone": "expressive",
+      "memory": "you told me about your childhood under the stars",
+      "letter": "Dear Parker,\n\nI still get that rush when I think back to when you told me about your childhood under the stars. You make the world feel bigger and I want to see it with you. I'm counting the days until I can hold you again.\n\nLove,\nSage"
+    },
+    {
+      "item_id": "J005",
+      "context": "The sender remembers a rainy Sunday at home.",
+      "tone": "playful",
+      "memory": "we built a blanket fort and refused to leave it",
+      "letter": "Dear Remy,\n\nI'm still recovering from the night we built a blanket fort and refused to leave it. You're the only person I'd happily share a blanket and a bad joke with. Counting down to our next completely pointless debate.\n\nLove,\nKai"
+    },
+    {
+      "item_id": "J052",
+      "context": "The sender remembers a rainy walk with their partner.",
+      "tone": "playful",
+      "memory": "you lent me your jacket when the rain soaked mine",
+      "letter": "Dear Lee,\n\nFor the record, I blame you for the night you lent me your jacket when the rain soaked mine. I've probably used up my annual allowance of being spoiled. I promise to return the favour with interest.\n\nLove,\nJo"
+    },
+    {
+      "item_id": "J035",
+      "context": "The sender remembers an unplanned day out with their partner.",
+      "tone": "understated",
+      "memory": "we took the wrong bus and found a quiet beach",
+      "letter": "Dear Kim,\n\nI thought about the time we took the wrong bus and found a quiet beach. Every small detour feels like a trip when it's with you. Let me know when you're free this week.\n\nLove,\nRobin"
+    },
+    {
+      "item_id": "J051",
+      "context": "The sender remembers a rainy walk with their partner.",
+      "tone": "playful",
+      "memory": "you lent me your jacket when the rain soaked mine",
+      "letter": "Dear Lee,\n\nYour honour I'd like the record to show that you lent me your jacket when the rain soaked mine. Your talent for looking after me is starting to look suspicious. I promise to return the favour with interest.\n\nLove,\nJo"
+    },
+    {
+      "item_id": "J029",
+      "context": "The sender is writing to their partner after a long late shift.",
+      "tone": "understated",
+      "memory": "you saved me the last slice of cake after my late shift",
+      "letter": "Dear Mira,\n\nDo you remember when you saved me the last slice of cake after my late shift? Being near you is the easiest part of my day. I look forward to seeing you again.\n\nLove,\nChris"
+    },
+    {
+      "item_id": "J009",
+      "context": "The sender remembers a time when they lived in different cities.",
+      "tone": "expressive",
+      "memory": "we stayed on the phone until we both fell asleep",
+      "letter": "Dear Emery,\n\nMy mind keeps going back to when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. I'm counting the days until I can hold you again.\n\nLove,\nFinley"
+    },
+    {
+      "item_id": "J056",
+      "context": "The sender is writing to their partner after a long late shift.",
+      "tone": "understated",
+      "memory": "you saved me the last slice of cake after my late shift",
+      "letter": "Dear Mira,\n\nI still remember when you saved me the last slice of cake after my late shift. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.\n\nLove,\nChris"
+    },
+    {
+      "item_id": "J033",
+      "context": "The sender is writing about a day when they had very little energy left.",
+      "tone": "understated",
+      "memory": "you walked home with me when I was too tired to talk",
+      "letter": "Dear Noor,\n\nI thought about the time you walked home with me when I was too tired to talk. I like discovering new places with you. I wish I could tell you this in person.\n\nLove,\nDani"
+    },
+    {
+      "item_id": "J055",
+      "context": "The sender remembers a camping night with their partner.",
+      "tone": "expressive",
+      "memory": "you told me about your childhood under the stars",
+      "letter": "Dear Parker,\n\nI can still picture the moment when you told me about your childhood under the stars. You make the world feel bigger and I want to see it with you. I wish I could tell you all of this while we're sitting together.\n\nLove,\nSage"
+    },
+    {
+      "item_id": "J087",
+      "context": "The sender thinks about an ordinary evening at home.",
+      "tone": "understated",
+      "memory": "we cooked dinner together without needing to talk",
+      "letter": "Dear Avery,\n\nSometimes I think about the day we cooked dinner together without needing to talk. I notice the quiet ways you look out for me. I'll call you when I get home tonight.\n\nLove,\nCharlie"
+    },
+    {
+      "item_id": "J089",
+      "context": "The sender thinks back to the morning of an important appointment.",
+      "tone": "expressive",
+      "memory": "you held my hand until they called my name",
+      "letter": "Dear Riley,\n\nI could spend all evening thinking about how you held my hand until they called my name. Even the smallest kindness from you stays with me for days. Every part of me is waiting for the moment I see you again.\n\nLove,\nJordan"
+    },
+    {
+      "item_id": "J059",
+      "context": "The sender remembers a time when they lived in different cities.",
+      "tone": "expressive",
+      "memory": "we stayed on the phone until we both fell asleep",
+      "letter": "Dear Emery,\n\nMy mind keeps going back to when we stayed on the phone until we both fell asleep. The whole world goes quiet when I'm close to you. I have a thousand things I want to tell you.\n\nLove,\nFinley"
+    },
+    {
+      "item_id": "J042",
+      "context": "The sender looks back on a long winter road trip.",
+      "tone": "expressive",
+      "memory": "we drove all night to see the northern lights",
+      "letter": "Dear Morgan,\n\nI can still picture the moment when we drove all night to see the northern lights. With you, every unknown street feels like the start of a story. I'm counting the days until I can hold you again.\n\nLove,\nQuinn"
+    },
+    {
+      "item_id": "J090",
+      "context": "The sender remembers a journey home together.",
+      "tone": "understated",
+      "memory": "we shared one pair of earphones on the train home",
+      "letter": "Dear Hayden,\n\nI still remember when we shared one pair of earphones on the train home. Every small detour feels like a trip when it's with you. I wish I could tell you this in person.\n\nLove,\nReese"
+    },
+    {
+      "item_id": "J092",
+      "context": "The sender remembers a meal at a new restaurant.",
+      "tone": "playful",
+      "memory": "we ordered the one dish neither of us could pronounce",
+      "letter": "Dear Drew,\n\nI'm still recovering from the night we ordered the one dish neither of us could pronounce. Your talent for looking after me is starting to look suspicious. I promise to return the favour with interest.\n\nLove,\nSky"
+    },
+    {
+      "item_id": "J007",
+      "context": "The sender remembers a journey home together.",
+      "tone": "understated",
+      "memory": "we shared one pair of earphones on the train home",
+      "letter": "Dear Hayden,\n\nI was reminded of the evening we shared one pair of earphones on the train home. Being near you is the easiest part of my day. I wanted you to know I've been thinking of you.\n\nLove,\nReese"
+    },
+    {
+      "item_id": "J083",
+      "context": "The sender remembers an autumn outing.",
+      "tone": "playful",
+      "memory": "we got lost in the corn maze for two hours",
+      "letter": "Dear Rowan,\n\nI'm filing a formal report about the time we got lost in the corn maze for two hours. At this point talking to you is one of my most time-consuming hobbies. Same time next week? I'll bring the life jackets.\n\nLove,\nBlake"
+    },
+    {
+      "item_id": "J043",
+      "context": "The sender remembers their first trip abroad together.",
+      "tone": "expressive",
+      "memory": "we jumped on the first ferry without checking where it went",
+      "letter": "Dear Jamie,\n\nI still get that rush when I think back to when we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I can't wait to find out where we end up next.\n\nLove,\nCasey"
+    },
+    {
+      "item_id": "J066",
+      "context": "The sender thinks back to a weekend walk in the hills.",
+      "tone": "understated",
+      "memory": "we kept walking past the last marked trail",
+      "letter": "Dear Ellis,\n\nI keep thinking about when we kept walking past the last marked trail. I like discovering new places with you. Let me know when you're free this week.\n\nLove,\nMax"
+    },
+    {
+      "item_id": "J069",
+      "context": "The sender remembers a rainy walk with their partner.",
+      "tone": "playful",
+      "memory": "you lent me your jacket when the rain soaked mine",
+      "letter": "Dear Lee,\n\nI'm pretty sure I owe you one for that day you lent me your jacket when the rain soaked mine. You're the only person I'd happily share a blanket and a bad joke with. Let's do it all again, preferably with snacks.\n\nLove,\nJo"
+    },
+    {
+      "item_id": "J032",
+      "context": "The sender remembers a meal at a new restaurant.",
+      "tone": "playful",
+      "memory": "we ordered the one dish neither of us could pronounce",
+      "letter": "Dear Drew,\n\nI'm filing a formal report about the time we ordered the one dish neither of us could pronounce. You make even my worst ideas seem worth a try. I promise to return the favour with interest.\n\nLove,\nSky"
+    },
+    {
+      "item_id": "J053",
+      "context": "The sender remembers a meal at a new restaurant.",
+      "tone": "playful",
+      "memory": "we ordered the one dish neither of us could pronounce",
+      "letter": "Dear Drew,\n\nI'm pretty sure I owe you one for that day we ordered the one dish neither of us could pronounce. At this point talking to you is one of my most time-consuming hobbies. I promise to return the favour with interest.\n\nLove,\nSky"
+    },
+    {
+      "item_id": "J065",
+      "context": "The sender remembers their first trip abroad together.",
+      "tone": "expressive",
+      "memory": "we jumped on the first ferry without checking where it went",
+      "letter": "Dear Jamie,\n\nI still get that rush when I think back to when we jumped on the first ferry without checking where it went. There is something about the way you care for me that I carry into every day. I have a thousand things I want to tell you.\n\nLove,\nCasey"
+    },
+    {
+      "item_id": "J019",
+      "context": "The sender remembers a meal at a new restaurant.",
+      "tone": "playful",
+      "memory": "we ordered the one dish neither of us could pronounce",
+      "letter": "Dear Drew,\n\nFor the record, I blame you for the night we ordered the one dish neither of us could pronounce. You make even my worst ideas seem worth a try. I promise to return the favour with interest.\n\nLove,\nSky"
+    },
+    {
+      "item_id": "J044",
+      "context": "The sender remembers an unplanned day out with their partner.",
+      "tone": "understated",
+      "memory": "we took the wrong bus and found a quiet beach",
+      "letter": "Dear Kim,\n\nI thought about the time we took the wrong bus and found a quiet beach. You make me feel looked after. I'll call you when I get home tonight.\n\nLove,\nRobin"
+    },
+    {
+      "item_id": "J088",
+      "context": "The sender remembers a rainy walk with their partner.",
+      "tone": "playful",
+      "memory": "you lent me your jacket when the rain soaked mine",
+      "letter": "Dear Lee,\n\nFor the record, I blame you for the night you lent me your jacket when the rain soaked mine. At this point talking to you is one of my most time-consuming hobbies. Counting down to our next completely pointless debate.\n\nLove,\nJo"
+    },
+    {
+      "item_id": "J062",
+      "context": "The sender is writing about a day when they had very little energy left.",
+      "tone": "understated",
+      "memory": "you walked home with me when I was too tired to talk",
+      "letter": "Dear Noor,\n\nSometimes I think about the day you walked home with me when I was too tired to talk. I notice the quiet ways you look out for me. I'll call you when I get home tonight.\n\nLove,\nDani"
+    },
+    {
+      "item_id": "J072",
+      "context": "The sender looks back on a long winter road trip.",
+      "tone": "expressive",
+      "memory": "we drove all night to see the northern lights",
+      "letter": "Dear Morgan,\n\nI still get that rush when I think back to when we drove all night to see the northern lights. You make the world feel bigger and I want to see it with you. I'm counting the days until I can hold you again.\n\nLove,\nQuinn"
+    },
+    {
+      "item_id": "J018",
+      "context": "The sender remembers a time when they lived in different cities.",
+      "tone": "expressive",
+      "memory": "we stayed on the phone until we both fell asleep",
+      "letter": "Dear Emery,\n\nI still get that rush when I think back to when we stayed on the phone until we both fell asleep. With you, every unknown street feels like the start of a story. I'm counting the days until I can hold you again.\n\nLove,\nFinley"
+    },
+    {
+      "item_id": "J016",
+      "context": "The sender remembers a rainy walk with their partner.",
+      "tone": "playful",
+      "memory": "you lent me your jacket when the rain soaked mine",
+      "letter": "Dear Lee,\n\nI'm filing a formal report about the time you lent me your jacket when the rain soaked mine. I've probably used up my annual allowance of being spoiled. Let's do it all again, preferably with snacks.\n\nLove,\nJo"
+    },
+    {
+      "item_id": "J024",
+      "context": "The sender remembers a rainy Sunday at home.",
+      "tone": "playful",
+      "memory": "we built a blanket fort and refused to leave it",
+      "letter": "Dear Remy,\n\nI'm pretty sure I owe you one for that day we built a blanket fort and refused to leave it. You're the only person I'd happily share a blanket and a bad joke with. See you soon, if only to maintain my excellent attendance record.\n\nLove,\nKai"
+    },
+    {
+      "item_id": "J012",
+      "context": "The sender thinks back to a weekend walk in the hills.",
+      "tone": "understated",
+      "memory": "we kept walking past the last marked trail",
+      "letter": "Dear Ellis,\n\nI thought about the time we kept walking past the last marked trail. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.\n\nLove,\nMax"
+    },
+    {
+      "item_id": "J036",
+      "context": "The sender remembers waiting for a late bus together.",
+      "tone": "playful",
+      "memory": "we invented a secret handshake at the bus stop",
+      "letter": "Dear Jules,\n\nLet it be known that we invented a secret handshake at the bus stop. You're the only person I'd happily share a blanket and a bad joke with. I'll be here pretending not to miss you.\n\nLove,\nNico"
+    },
+    {
+      "item_id": "J013",
+      "context": "The sender remembers waiting for a late bus together.",
+      "tone": "playful",
+      "memory": "we invented a secret handshake at the bus stop",
+      "letter": "Dear Jules,\n\nI'm filing a formal report about the time we invented a secret handshake at the bus stop. You make even my worst ideas seem worth a try. Same time next week? I'll bring the life jackets.\n\nLove,\nNico"
+    },
+    {
+      "item_id": "J037",
+      "context": "The sender remembers a rainy Sunday at home.",
+      "tone": "playful",
+      "memory": "we built a blanket fort and refused to leave it",
+      "letter": "Dear Remy,\n\nI'm filing a formal report about the time we built a blanket fort and refused to leave it. Your talent for looking after me is starting to look suspicious. I'll be here pretending not to miss you.\n\nLove,\nKai"
+    },
+    {
+      "item_id": "J093",
+      "context": "The sender remembers an unplanned day out with their partner.",
+      "tone": "understated",
+      "memory": "we took the wrong bus and found a quiet beach",
+      "letter": "Dear Kim,\n\nSometimes I think about the day we took the wrong bus and found a quiet beach. You make me feel looked after. I wanted you to know I've been thinking of you.\n\nLove,\nRobin"
+    },
+    {
+      "item_id": "J015",
+      "context": "The sender remembers a rainy Sunday at home.",
+      "tone": "playful",
+      "memory": "we built a blanket fort and refused to leave it",
+      "letter": "Dear Remy,\n\nYour honour I'd like the record to show that we built a blanket fort and refused to leave it. You make even my worst ideas seem worth a try. Same time next week? I'll bring the life jackets.\n\nLove,\nKai"
+    },
+    {
+      "item_id": "J041",
+      "context": "The sender remembers a kitchen mishap at home.",
+      "tone": "playful",
+      "memory": "you brought me noodles after I burned the toast",
+      "letter": "Dear Ari,\n\nI'm still recovering from the night you brought me noodles after I burned the toast. I've probably used up my annual allowance of being spoiled. I promise to return the favour with interest.\n\nLove,\nTaylor"
+    },
+    {
+      "item_id": "J050",
+      "context": "The sender is writing to their partner after a long late shift.",
+      "tone": "understated",
+      "memory": "you saved me the last slice of cake after my late shift",
+      "letter": "Dear Mira,\n\nDo you remember when you saved me the last slice of cake after my late shift? I notice the quiet ways you look out for me. I look forward to seeing you again.\n\nLove,\nChris"
+    },
+    {
+      "item_id": "J022",
+      "context": "The sender remembers a rainy Sunday at home.",
+      "tone": "playful",
+      "memory": "we built a blanket fort and refused to leave it",
+      "letter": "Dear Remy,\n\nI'm pretty sure I owe you one for that day we built a blanket fort and refused to leave it. At this point talking to you is one of my most time-consuming hobbies. I promise to return the favour with interest.\n\nLove,\nKai"
+    },
+    {
+      "item_id": "J084",
+      "context": "The sender thinks about an ordinary evening at home.",
+      "tone": "understated",
+      "memory": "we cooked dinner together without needing to talk",
+      "letter": "Dear Avery,\n\nI keep thinking about when we cooked dinner together without needing to talk. Being near you is the easiest part of my day. I'll call you when I get home tonight.\n\nLove,\nCharlie"
+    },
+    {
+      "item_id": "J027",
+      "context": "The sender remembers their first trip abroad together.",
+      "tone": "expressive",
+      "memory": "we jumped on the first ferry without checking where it went",
+      "letter": "Dear Jamie,\n\nMy heart still races when I remember how we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I wish I could tell you all of this while we're sitting together.\n\nLove,\nCasey"
+    },
+    {
+      "item_id": "J011",
+      "context": "The sender remembers an autumn outing.",
+      "tone": "playful",
+      "memory": "we got lost in the corn maze for two hours",
+      "letter": "Dear Rowan,\n\nLet it be known that we got lost in the corn maze for two hours. You make even my worst ideas seem worth a try. I promise to return the favour with interest.\n\nLove,\nBlake"
+    },
+    {
+      "item_id": "J049",
+      "context": "The sender remembers an autumn outing.",
+      "tone": "playful",
+      "memory": "we got lost in the corn maze for two hours",
+      "letter": "Dear Rowan,\n\nYour honour I'd like the record to show that we got lost in the corn maze for two hours. I'd get lost anywhere as long as you're the one holding the map upside down. See you soon, if only to maintain my excellent attendance record.\n\nLove,\nBlake"
+    },
+    {
+      "item_id": "J031",
+      "context": "The sender is writing about a day when they had very little energy left.",
+      "tone": "understated",
+      "memory": "you walked home with me when I was too tired to talk",
+      "letter": "Dear Noor,\n\nI thought about the time you walked home with me when I was too tired to talk. I notice the quiet ways you look out for me. I wanted you to know I've been thinking of you.\n\nLove,\nDani"
+    },
+    {
+      "item_id": "J006",
+      "context": "The sender remembers a camping night with their partner.",
+      "tone": "expressive",
+      "memory": "you told me about your childhood under the stars",
+      "letter": "Dear Parker,\n\nMy heart still races when I remember how you told me about your childhood under the stars. Nothing feels as much like home as the space right next to you. I'm counting the days until I can hold you again.\n\nLove,\nSage"
+    },
+    {
+      "item_id": "J060",
+      "context": "The sender remembers an unplanned day out with their partner.",
+      "tone": "understated",
+      "memory": "we took the wrong bus and found a quiet beach",
+      "letter": "Dear Kim,\n\nI was reminded of the evening we took the wrong bus and found a quiet beach. Every small detour feels like a trip when it's with you. I wish I could tell you this in person.\n\nLove,\nRobin"
+    },
+    {
+      "item_id": "J054",
+      "context": "The sender is writing after a stressful week away.",
+      "tone": "expressive",
+      "memory": "you stayed awake so I could call you when I got back",
+      "letter": "Dear Sam,\n\nI could spend all evening thinking about how you stayed awake so I could call you when I got back. Even the smallest kindness from you stays with me for days. I'm counting the days until I can hold you again.\n\nLove,\nAlex"
+    },
+    {
+      "item_id": "J030",
+      "context": "The sender remembers waiting for a late bus together.",
+      "tone": "playful",
+      "memory": "we invented a secret handshake at the bus stop",
+      "letter": "Dear Jules,\n\nI'm pretty sure I owe you one for that day we invented a secret handshake at the bus stop. You're the only person I'd happily share a blanket and a bad joke with. I promise to return the favour with interest.\n\nLove,\nNico"
+    },
+    {
+      "item_id": "J038",
+      "context": "The sender remembers their first trip abroad together.",
+      "tone": "expressive",
+      "memory": "we jumped on the first ferry without checking where it went",
+      "letter": "Dear Jamie,\n\nI can still picture the moment when we jumped on the first ferry without checking where it went. You make the world feel bigger and I want to see it with you. I can't wait to find out where we end up next.\n\nLove,\nCasey"
+    },
+    {
+      "item_id": "J017",
+      "context": "The sender thinks about an ordinary evening at home.",
+      "tone": "understated",
+      "memory": "we cooked dinner together without needing to talk",
+      "letter": "Dear Avery,\n\nI keep thinking about when we cooked dinner together without needing to talk. Every small detour feels like a trip when it's with you. I look forward to seeing you again.\n\nLove,\nCharlie"
+    },
+    {
+      "item_id": "J061",
+      "context": "The sender remembers an autumn outing.",
+      "tone": "playful",
+      "memory": "we got lost in the corn maze for two hours",
+      "letter": "Dear Rowan,\n\nYour honour I'd like the record to show that we got lost in the corn maze for two hours. You're the only person I'd happily share a blanket and a bad joke with. Same time next week? I'll bring the life jackets.\n\nLove,\nBlake"
+    },
+    {
+      "item_id": "J039",
+      "context": "The sender remembers a camping night with their partner.",
+      "tone": "expressive",
+      "memory": "you told me about your childhood under the stars",
+      "letter": "Dear Parker,\n\nI keep reliving the moment you told me about your childhood under the stars. Even the smallest kindness from you stays with me for days. I can't wait to find out where we end up next.\n\nLove,\nSage"
+    },
+    {
+      "item_id": "J078",
+      "context": "The sender remembers a kitchen mishap at home.",
+      "tone": "playful",
+      "memory": "you brought me noodles after I burned the toast",
+      "letter": "Dear Ari,\n\nYour honour I'd like the record to show that you brought me noodles after I burned the toast. I'd get lost anywhere as long as you're the one holding the map upside down. See you soon, if only to maintain my excellent attendance record.\n\nLove,\nTaylor"
+    },
+    {
+      "item_id": "J086",
+      "context": "The sender remembers a journey home together.",
+      "tone": "understated",
+      "memory": "we shared one pair of earphones on the train home",
+      "letter": "Dear Hayden,\n\nI keep thinking about when we shared one pair of earphones on the train home. Being near you is the easiest part of my day. I'll call you when I get home tonight.\n\nLove,\nReese"
+    },
+    {
+      "item_id": "J026",
+      "context": "The sender is writing after a stressful week away.",
+      "tone": "expressive",
+      "memory": "you stayed awake so I could call you when I got back",
+      "letter": "Dear Sam,\n\nI could spend all evening thinking about how you stayed awake so I could call you when I got back. With you, every unknown street feels like the start of a story. I can't wait to find out where we end up next.\n\nLove,\nAlex"
+    },
+    {
+      "item_id": "J008",
+      "context": "The sender is writing after a stressful week away.",
+      "tone": "expressive",
+      "memory": "you stayed awake so I could call you when I got back",
+      "letter": "Dear Sam,\n\nI can still picture the moment when you stayed awake so I could call you when I got back. There is something about the way you care for me that I carry into every day. I have a thousand things I want to tell you.\n\nLove,\nAlex"
+    },
+    {
+      "item_id": "J071",
+      "context": "The sender is writing to their partner after a long late shift.",
+      "tone": "understated",
+      "memory": "you saved me the last slice of cake after my late shift",
+      "letter": "Dear Mira,\n\nI thought about the time you saved me the last slice of cake after my late shift. You make me feel looked after. I look forward to seeing you again.\n\nLove,\nChris"
+    },
+    {
+      "item_id": "J067",
+      "context": "The sender remembers a kitchen mishap at home.",
+      "tone": "playful",
+      "memory": "you brought me noodles after I burned the toast",
+      "letter": "Dear Ari,\n\nLet it be known that you brought me noodles after I burned the toast. You're the only person I'd happily share a blanket and a bad joke with. See you soon, if only to maintain my excellent attendance record.\n\nLove,\nTaylor"
+    },
+    {
+      "item_id": "J073",
+      "context": "The sender thinks back to the morning of an important appointment.",
+      "tone": "expressive",
+      "memory": "you held my hand until they called my name",
+      "letter": "Dear Riley,\n\nI still get that rush when I think back to when you held my hand until they called my name. You make the world feel bigger and I want to see it with you. If I could spend tonight anywhere, I would spend it beside you.\n\nLove,\nJordan"
+    },
+    {
+      "item_id": "J001",
+      "context": "The sender thinks back to a weekend walk in the hills.",
+      "tone": "understated",
+      "memory": "we kept walking past the last marked trail",
+      "letter": "Dear Ellis,\n\nSometimes I think about the day we kept walking past the last marked trail. I like discovering new places with you. I'll call you when I get home tonight.\n\nLove,\nMax"
+    },
+    {
+      "item_id": "J068",
+      "context": "The sender remembers their first trip abroad together.",
+      "tone": "expressive",
+      "memory": "we jumped on the first ferry without checking where it went",
+      "letter": "Dear Jamie,\n\nMy mind keeps going back to when we jumped on the first ferry without checking where it went. The whole world goes quiet when I'm close to you. I can't wait to find out where we end up next.\n\nLove,\nCasey"
+    },
+    {
+      "item_id": "J094",
+      "context": "The sender thinks back to the morning of an important appointment.",
+      "tone": "expressive",
+      "memory": "you held my hand until they called my name",
+      "letter": "Dear Riley,\n\nI could spend all evening thinking about how you held my hand until they called my name. Even the smallest kindness from you stays with me for days. I have a thousand things I want to tell you.\n\nLove,\nJordan"
+    },
+    {
+      "item_id": "J079",
+      "context": "The sender looks back on a long winter road trip.",
+      "tone": "expressive",
+      "memory": "we drove all night to see the northern lights",
+      "letter": "Dear Morgan,\n\nI can still picture the moment when we drove all night to see the northern lights. Nothing feels as much like home as the space right next to you. I can't wait to find out where we end up next.\n\nLove,\nQuinn"
+    },
+    {
+      "item_id": "J080",
+      "context": "The sender thinks about an ordinary evening at home.",
+      "tone": "understated",
+      "memory": "we cooked dinner together without needing to talk",
+      "letter": "Dear Avery,\n\nI still remember when we cooked dinner together without needing to talk. I can be myself around you. Let me know when you're free this week.\n\nLove,\nCharlie"
+    },
+    {
+      "item_id": "J040",
+      "context": "The sender thinks back to the morning of an important appointment.",
+      "tone": "expressive",
+      "memory": "you held my hand until they called my name",
+      "letter": "Dear Riley,\n\nMy heart still races when I remember how you held my hand until they called my name. With you, every unknown street feels like the start of a story. I have a thousand things I want to tell you.\n\nLove,\nJordan"
+    },
+    {
+      "item_id": "J025",
+      "context": "The sender is writing after a stressful week away.",
+      "tone": "expressive",
+      "memory": "you stayed awake so I could call you when I got back",
+      "letter": "Dear Sam,\n\nMy mind keeps going back to when you stayed awake so I could call you when I got back. You make the world feel bigger and I want to see it with you. Every part of me is waiting for the moment I see you again.\n\nLove,\nAlex"
+    },
+    {
+      "item_id": "J002",
+      "context": "The sender looks back on a long winter road trip.",
+      "tone": "expressive",
+      "memory": "we drove all night to see the northern lights",
+      "letter": "Dear Morgan,\n\nI keep reliving the moment we drove all night to see the northern lights. With you, every unknown street feels like the start of a story. I have a thousand things I want to tell you.\n\nLove,\nQuinn"
+    },
+    {
+      "item_id": "J085",
+      "context": "The sender remembers an autumn outing.",
+      "tone": "playful",
+      "memory": "we got lost in the corn maze for two hours",
+      "letter": "Dear Rowan,\n\nYour honour I'd like the record to show that we got lost in the corn maze for two hours. I'd get lost anywhere as long as you're the one holding the map upside down. Counting down to our next completely pointless debate.\n\nLove,\nBlake"
+    },
+    {
+      "item_id": "J021",
+      "context": "The sender thinks back to the morning of an important appointment.",
+      "tone": "expressive",
+      "memory": "you held my hand until they called my name",
+      "letter": "Dear Riley,\n\nMy mind keeps going back to when you held my hand until they called my name. Even the smallest kindness from you stays with me for days. Every part of me is waiting for the moment I see you again.\n\nLove,\nJordan"
+    },
+    {
+      "item_id": "J034",
+      "context": "The sender remembers a time when they lived in different cities.",
+      "tone": "expressive",
+      "memory": "we stayed on the phone until we both fell asleep",
+      "letter": "Dear Emery,\n\nI still get that rush when I think back to when we stayed on the phone until we both fell asleep. You make the world feel bigger and I want to see it with you. I'm counting the days until I can hold you again.\n\nLove,\nFinley"
+    },
+    {
+      "item_id": "J047",
+      "context": "The sender remembers a journey home together.",
+      "tone": "understated",
+      "memory": "we shared one pair of earphones on the train home",
+      "letter": "Dear Hayden,\n\nSometimes I think about the day we shared one pair of earphones on the train home. I can be myself around you. Let me know when you're free this week.\n\nLove,\nReese"
+    },
+    {
+      "item_id": "J048",
+      "context": "The sender remembers a kitchen mishap at home.",
+      "tone": "playful",
+      "memory": "you brought me noodles after I burned the toast",
+      "letter": "Dear Ari,\n\nYour honour I'd like the record to show that you brought me noodles after I burned the toast. Your talent for looking after me is starting to look suspicious. Same time next week? I'll bring the life jackets.\n\nLove,\nTaylor"
+    },
+    {
+      "item_id": "J004",
+      "context": "The sender remembers a camping night with their partner.",
+      "tone": "expressive",
+      "memory": "you told me about your childhood under the stars",
+      "letter": "Dear Parker,\n\nI could spend all evening thinking about how you told me about your childhood under the stars. Nothing feels as much like home as the space right next to you. I have a thousand things I want to tell you.\n\nLove,\nSage"
+    },
+    {
+      "item_id": "J091",
+      "context": "The sender remembers a meal at a new restaurant.",
+      "tone": "playful",
+      "memory": "we ordered the one dish neither of us could pronounce",
+      "letter": "Dear Drew,\n\nI'm still recovering from the night we ordered the one dish neither of us could pronounce. You make even my worst ideas seem worth a try. Same time next week? I'll bring the life jackets.\n\nLove,\nSky"
+    },
+    {
+      "item_id": "J023",
+      "context": "The sender is writing after a stressful week away.",
+      "tone": "expressive",
+      "memory": "you stayed awake so I could call you when I got back",
+      "letter": "Dear Sam,\n\nMy mind keeps going back to when you stayed awake so I could call you when I got back. Even the smallest kindness from you stays with me for days. I have a thousand things I want to tell you.\n\nLove,\nAlex"
+    },
+    {
+      "item_id": "J046",
+      "context": "The sender thinks about an ordinary evening at home.",
+      "tone": "understated",
+      "memory": "we cooked dinner together without needing to talk",
+      "letter": "Dear Avery,\n\nSometimes I think about the day we cooked dinner together without needing to talk. I can be myself around you. I wanted you to know I've been thinking of you.\n\nLove,\nCharlie"
+    }
+  ]
+}
